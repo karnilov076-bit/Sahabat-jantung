@@ -8,41 +8,41 @@
 <style>
   :root {
     color-scheme: light only;
-    --bg-page: #F8FAFC;
+    --bg-page: #F6FAFD;
     --bg-card: #FFFFFF;
-    --bg-soft: #F1F5F9;
-    --border-soft: #E2E8F0;
-    --border-mid: #CBD5E1;
+    --bg-soft: #F1F6FA;
+    --border-soft: #DCEAF5;
+    --border-mid: #C2DAEC;
 
-    --sky: #0284C7;
-    --sky-bright: #0EA5E9;
-    --sky-tint: #E8F4FC;
-    --sky-border: #BAE6FD;
+    --sky: #1580B8;
+    --sky-bright: #2A93CC;
+    --sky-tint: #EAF5FC;
+    --sky-border: #C3E2F5;
 
-    --coral: #EF4444;
-    --coral-dark: #E11D48;
-    --coral-tint: #FEF2F2;
-    --coral-border: #FECACA;
+    --coral: #EF6363;
+    --coral-dark: #E04F54;
+    --coral-tint: #FFF1F1;
+    --coral-border: #FBCACA;
 
-    --emerald: #10B981;
-    --emerald-dark: #059669;
-    --emerald-tint: #ECFDF5;
-    --emerald-border: #A7F3D0;
+    --emerald: #14B88A;
+    --emerald-dark: #0E9B74;
+    --emerald-tint: #EAFBF5;
+    --emerald-border: #AEEAD7;
 
-    --amber: #F59E0B;
-    --amber-dark: #B45309;
-    --amber-tint: #FFFBEB;
-    --amber-border: #FDE68A;
+    --amber: #F5B841;
+    --amber-dark: #D98E14;
+    --amber-tint: #FFF9EC;
+    --amber-border: #FCE0A2;
 
-    --violet: #7C3AED;
-    --violet-tint: #F5F3FF;
-    --violet-border: #DDD6FE;
+    --violet: #7C5CC4;
+    --violet-tint: #F4F0FC;
+    --violet-border: #D8CCF5;
 
     --text-main: #1E293B;
     --text-sub: #475569;
     --text-muted: #64748B;
 
-    --shadow-card: 0 6px 24px rgba(15, 23, 42, 0.05), 0 1px 4px rgba(15, 23, 42, 0.04);
+    --shadow-card: 0 6px 24px rgba(21, 128, 184, 0.06), 0 1px 4px rgba(15, 23, 42, 0.04);
     --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.04);
     --r-sm: 12px;
     --r-md: 18px;
@@ -57,9 +57,9 @@
   }
 
   html, body {
-    background-color: #F8FAFC !important;
+    background-color: #F6FAFD !important;
     color: #1E293B !important;
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-family: "Nunito", "Quicksand", "Segoe UI", system-ui, -apple-system, sans-serif;
     font-size: 16px;
     line-height: 1.55;
     min-height: 100vh;
@@ -106,9 +106,17 @@
     gap: 12px;
   }
 
-  .stikes-emblem {
-    width: 58px;
-    height: 58px;
+  .stikes-logo {
+    height: 56px;
+    width: auto;
+    display: block;
+    flex-shrink: 0;
+  }
+
+  .stikes-logo-team {
+    height: 52px;
+    width: auto;
+    display: block;
     flex-shrink: 0;
   }
 
@@ -200,19 +208,25 @@
     padding: 3px 8px;
     font-size: 0.74rem;
     font-weight: 700;
-    max-width: 155px;
+    max-width: 150px;
     cursor: pointer;
   }
 
-  .vo-speed-btn {
-    border: 1px solid var(--amber-border);
-    background: #FFFFFF;
-    color: var(--amber-dark);
-    border-radius: 999px;
-    padding: 3px 8px;
-    font-size: 0.73rem;
-    font-weight: 800;
+  .vo-pill-group input[type="range"] {
+    width: 62px;
+    accent-color: var(--amber-dark);
     cursor: pointer;
+  }
+
+  .vo-hint {
+    width: 100%;
+    font-size: 0.73rem;
+    color: var(--amber-dark);
+    background: var(--amber-tint);
+    border-top: 1px solid var(--amber-border);
+    padding: 5px 18px;
+    text-align: center;
+    display: none;
   }
 
   /* ==================== CONTAINER & HERO BANNER ==================== */
@@ -223,7 +237,7 @@
   }
 
   .hero-banner {
-    background: linear-gradient(135deg, #E8F4FC 0%, #F4F9FC 52%, #FEF5E7 100%);
+    background: linear-gradient(135deg, #EAF5FC 0%, #FFFFFF 55%, #FFF8EE 100%);
     border: 1.5px solid var(--sky-border);
     border-radius: var(--r-lg);
     padding: 24px 26px 20px;
@@ -982,11 +996,18 @@
   .q-fb { margin-top: 8px; font-size: 0.84rem; color: var(--text-sub); display: none; }
 
   .team-box {
-    background: linear-gradient(135deg, #E8F4FC 0%, #FFFFFF 55%, #ECFDF5 100%);
+    background: linear-gradient(135deg, #EAF5FC 0%, #FFFFFF 55%, #EAFBF5 100%);
     border: 1.5px solid var(--sky-border);
     border-radius: var(--r-md);
     padding: 18px 20px;
     margin-top: 18px;
+  }
+
+  .team-head {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: wrap;
   }
 
   .team-grid {
@@ -1055,55 +1076,41 @@
 <header class="topbar">
   <div class="topbar-inner">
     <div class="brand-lockup">
-      <!-- Official STIKes Fatmawati Pentagon Emblem Recreation -->
-      <svg class="stikes-emblem" viewBox="0 0 220 210" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Logo Resmi STIKes Fatmawati">
-        <!-- Cream-Yellow Pentagon Shield with Forest Green Border -->
-        <polygon points="110,12 198,78 164,186 56,186 22,78" fill="#FDF3D0" stroke="#2B6E36" stroke-width="4.5" stroke-linejoin="round"/>
-        <!-- Sweeping Forest-Green Calligraphic Leaf Flourishes -->
-        <path d="M98 144 C66 138, 42 114, 52 86 C60 66, 86 68, 92 88 C96 102, 82 114, 70 106 C62 100, 66 86, 78 88" fill="none" stroke="#2B6E36" stroke-width="6.5" stroke-linecap="round"/>
-        <path d="M104 148 C102 104, 102 64, 114 44 C122 32, 134 38, 128 54 C122 68, 108 72, 106 60" fill="none" stroke="#2B6E36" stroke-width="6.5" stroke-linecap="round"/>
-        <path d="M114 142 C126 102, 148 76, 166 86 C178 94, 172 112, 156 112 C142 112, 136 98, 148 92" fill="none" stroke="#2B6E36" stroke-width="6.5" stroke-linecap="round"/>
-        <path d="M118 148 C144 132, 174 128, 182 142 C188 152, 176 164, 160 158 C148 154, 146 142, 156 140" fill="none" stroke="#2B6E36" stroke-width="6.5" stroke-linecap="round"/>
-        <!-- Open Book (Blue Covers, White Pages, Dark Shadow Accent, Purple-Blue Base) -->
-        <path d="M68 134 L110 138 L152 134 L156 142 L110 146 L64 142 Z" fill="#4B3F8F"/>
-        <path d="M72 94 Q91 90 110 98 L110 136 Q91 130 70 134 Z" fill="#FFFFFF" stroke="#1D70B8" stroke-width="3.2" stroke-linejoin="round"/>
-        <path d="M148 94 Q129 90 110 98 L110 136 Q129 130 150 134 Z" fill="#FFFFFF" stroke="#1D70B8" stroke-width="3.2" stroke-linejoin="round"/>
-        <!-- Left Book Inner Page Fold Accent -->
-        <path d="M74 96 C78 112, 82 124, 92 132 L72 132 Z" fill="#1E293B"/>
-        <!-- Golden Florence Nightingale Lamp -->
-        <ellipse cx="110" cy="109" rx="13" ry="6" fill="#FACC15" stroke="#CA8A04" stroke-width="1.4"/>
-        <path d="M97 109 L89 102 L98 105 Z" fill="#FACC15" stroke="#CA8A04" stroke-width="1.2"/>
-        <path d="M123 107 C131 103, 132 115, 122 114" fill="none" stroke="#FACC15" stroke-width="2.6" stroke-linecap="round"/>
-        <ellipse cx="110" cy="104" rx="7.5" ry="3.2" fill="#0284C7"/>
-        <rect x="107" y="115" width="6" height="7" fill="#FACC15"/>
-        <rect x="101" y="122" width="18" height="3.5" rx="1.5" fill="#FACC15" stroke="#CA8A04" stroke-width="1"/>
-        <!-- Red Flame -->
-        <path d="M91 102 C88 94, 90 85, 93 80 C96 86, 97 95, 93 102 Z" fill="#DC2626"/>
-        <!-- Bold Black Text: STIKES FATMAWATI -->
-        <text x="110" y="173" font-family="Arial, Helvetica, sans-serif" font-size="14.2" font-weight="900" fill="#111827" text-anchor="middle" letter-spacing="0.3">STIKES FATMAWATI</text>
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 192" class="stikes-logo" aria-label="Logo STIKes Fatmawati">
+        <polygon points="100,4 196,74 160,188 40,188 4,74" fill="#FDF2D0" stroke="#2E6F3E" stroke-width="3.8"/>
+        <path fill="#2E6F3E" fill-rule="evenodd" d="M98.5,76Q97,77 93,75Q89,73 87.5,62Q86,51 88.5,43Q91,35 96.5,30Q102,25 107.5,30Q113,35 115.5,41.5Q118,48 115.5,52Q113,56 110,49Q107,42 104.5,39Q102,36 99.5,35.5Q97,35 95,37Q93,39 91.5,46Q90,53 95,64Q100,75 98.5,76Z M117.5,70Q117,76 113.5,75Q110,74 110.5,71Q111,68 120,55.5Q129,43 132.5,47Q136,51 139,59Q142,67 137.5,66.5Q133,66 130,60.5Q127,55 122.5,59.5Q118,64 117.5,70Z M70.5,124Q69,125 65.5,125Q62,125 58.5,121.5Q55,118 53,112Q51,106 51,98Q51,90 56,75.5Q61,61 67,53Q73,45 77.5,51.5Q82,58 83,64.5Q84,71 82,71Q80,71 78.5,73.5Q77,76 76.5,70Q76,64 73,60.5Q70,57 69,57.5Q68,58 64.5,68.5Q61,79 62,92.5Q63,106 61.5,113Q60,120 66,121.5Q72,123 70.5,124Z M133,83Q127,84 126,81.5Q125,79 127,78Q129,77 132,77Q135,77 137,79.5Q139,82 133,83Z M153.5,139Q143,143 127.5,139Q112,135 103.5,135Q95,135 99,132Q103,129 108,127.5Q113,126 118.5,126Q124,126 136.5,131Q149,136 155.5,134Q162,132 164.5,127Q167,122 167.5,116.5Q168,111 164,105Q160,99 153.5,97Q147,95 139.5,101.5Q132,108 131,104.5Q130,101 135,94.5Q140,88 148,86.5Q156,85 159.5,86.5Q163,88 166.5,92Q170,96 172,101Q174,106 174,112Q174,118 172.5,122.5Q171,127 167.5,131Q164,135 153.5,139Z M64,141Q56,143 47,141Q38,139 32,131.5Q26,124 26,118.5Q26,113 28,108Q30,103 33.5,98.5Q37,94 42,91Q47,88 41,99Q35,110 35.5,115.5Q36,121 40.5,126.5Q45,132 49,134Q53,136 59.5,136.5Q66,137 72,134.5Q78,132 83,127Q88,122 90.5,123Q93,124 82.5,131.5Q72,139 64,141Z M87,143Q85,149 83,148.5Q81,148 83,142.5Q85,137 90.5,130.5Q96,124 97.5,124Q99,124 94,130.5Q89,137 87,143Z"/>
+        <path fill="#1B85D1" stroke="#183459" stroke-width="1" d="M68,77 L74,73 L68,116 L60,122 Z M131,77 L125,73 L131,116 L139,122 Z"/>
+        <path fill="#4C4A94" stroke="#183459" stroke-width="1" d="M60,122 L68,114 Q84,108 100,117 Q116,108 131,114 L139,122 Q118,125 100,122 Q82,125 60,122 Z"/>
+        <path fill="#FFFFFF" stroke="#183459" stroke-width="1.2" d="M74,72 Q88,69 100,76 L100,117 Q85,109 68,114 Z M125,72 Q111,69 100,76 L100,117 Q115,109 131,114 Z"/>
+        <path fill="#111111" d="M81.5,103.5Q84,109 79,105.5Q74,102 72,97.5Q70,93 70,90Q70,87 72,90.5Q74,94 76.5,96Q79,98 81.5,103.5Z"/>
+        <path fill="#F4DF2A" d="M100.5,104Q97,105 93.5,104Q90,103 90,101.5Q90,100 90.5,99.5Q91,99 93,99.5Q95,100 95.5,98.5Q96,97 93,94Q90,91 85.5,88.5Q81,86 80.5,85Q80,84 81.5,84Q83,84 85.5,85.5Q88,87 90,87Q92,87 94.5,88.5Q97,90 99,89Q101,88 103,89.5Q105,91 106.5,91Q108,91 109,90Q110,89 108.5,87Q107,85 108.5,85Q110,85 110.5,87Q111,89 110,90.5Q109,92 107.5,93Q106,94 104,94Q102,94 99.5,96Q97,98 97.5,99.5Q98,101 100.5,100Q103,99 103.5,101Q104,103 100.5,104Z"/>
+        <path fill="#14A3B8" d="M99,87Q98,88 96,87Q94,86 95,85Q96,84 98,85Q100,86 99,87Z"/>
+        <path fill="#C92A2A" d="M83,80Q83,83 81.5,82Q80,81 80.5,77.5Q81,74 82,75.5Q83,77 83,80Z"/>
+        <text x="100" y="169" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="11.8" letter-spacing="0.2" fill="#111111">STIKES FATMAWATI</text>
       </svg>
 
       <div>
         <div class="brand-title">Sahabat Jantung</div>
-        <div class="brand-sub">Edukasi Pediatrik ASD &amp; VSD • STIKes Fatmawati</div>
+        <div class="brand-sub">Edukasi Pediatrik ASD &amp; VSD • STIKes Fatmawati Jakarta</div>
       </div>
     </div>
 
     <div class="toolbar">
       <div class="persp-switch" role="group" aria-label="Pilih Mode Bahasa">
-        <button type="button" class="persp-btn active" id="btnAwam" onclick="setPerspective('family')">Mode Keluarga &amp; Anak</button>
-        <button type="button" class="persp-btn" id="btnMedis" onclick="setPerspective('medical')">Mode Medis &amp; Perawat</button>
+        <button type="button" class="persp-btn active" id="btnAwam" onclick="setPerspective('family')">Keluarga &amp; Anak</button>
+        <button type="button" class="persp-btn" id="btnMedis" onclick="setPerspective('medical')">Medis &amp; Perawat</button>
       </div>
 
       <div class="vo-pill-group" title="Pengaturan Suara Pembaca Materi">
-        <span>Suara Pembaca:</span>
+        <span>Suara:</span>
         <select id="voSelect" aria-label="Pilih Suara Perempuan"></select>
-        <button type="button" class="vo-speed-btn" id="btnVoSpeed" onclick="toggleVoSpeed()">Santai 0.90x</button>
+        <input type="range" id="voSpeedSlider" min="0.85" max="1.05" step="0.05" value="0.90" oninput="setVoRate(this.value)" aria-label="Kecepatan Bicara">
+        <span id="lblVoSpeed">0.90x</span>
       </div>
 
       <button type="button" class="tool-btn on-emerald" id="btnSfx" onclick="toggleAudio()">
         <svg class="ico" viewBox="0 0 24 24"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
-        <span id="lblSfx">Efek Suara: Aktif</span>
+        <span id="lblSfx">Suara: Aktif</span>
       </button>
 
       <button type="button" class="tool-btn" id="btnText" onclick="toggleText()">
@@ -1111,6 +1118,9 @@
         <span id="lblText">Huruf: Normal</span>
       </button>
     </div>
+  </div>
+  <div id="voRoboticHint" class="vo-hint">
+    Tips: Untuk suara pembaca perempuan Indonesia yang paling natural, buka halaman ini di <strong>Microsoft Edge</strong> atau <strong>Google Chrome</strong>.
   </div>
 </header>
 
@@ -1155,23 +1165,23 @@
     <nav class="nav-pills" aria-label="Pilih Bagian Materi">
       <button type="button" class="nav-btn active" data-tab="t1" onclick="switchTab('t1')">
         <span class="nav-step">Bagian 1</span>
-        <span class="nav-title">Kenalan, X-Ray &amp; Stetoskop</span>
+        <span class="nav-title">Cek Dada &amp; Stetoskop</span>
       </button>
       <button type="button" class="nav-btn" data-tab="t2" onclick="switchTab('t2')">
         <span class="nav-step">Bagian 2</span>
-        <span class="nav-title">Simulator 4 Katup Jantung</span>
+        <span class="nav-title">Simulator 4 Ruang</span>
       </button>
       <button type="button" class="nav-btn" data-tab="t3" onclick="switchTab('t3')">
         <span class="nav-step">Bagian 3</span>
-        <span class="nav-title">Alur Patofisiologi 5 Tahap</span>
+        <span class="nav-title">Alur Patofisiologi</span>
       </button>
       <button type="button" class="nav-btn" data-tab="t4" onclick="switchTab('t4')">
         <span class="nav-step">Bagian 4</span>
-        <span class="nav-title">Gejala &amp; Radar Gagal Jantung</span>
+        <span class="nav-title">Gejala &amp; Deteksi Dini</span>
       </button>
       <button type="button" class="nav-btn" data-tab="t5" onclick="switchTab('t5')">
         <span class="nav-step">Bagian 5</span>
-        <span class="nav-title">Kuis Kasus, Tim &amp; Pustaka</span>
+        <span class="nav-title">Kuis &amp; Tim Penyusun</span>
       </button>
     </nav>
   </section>
@@ -1731,27 +1741,43 @@
 
       <!-- Academic Team Card -->
       <div class="team-box">
-        <div style="font-size:0.74rem; font-weight:800; text-transform:uppercase; letter-spacing:0.05em; color:#0369A1;">
-          Program Studi S1 Keperawatan — STIKes Fatmawati Jakarta
+        <div class="team-head">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 192" class="stikes-logo-team" aria-label="Logo STIKes Fatmawati">
+            <polygon points="100,4 196,74 160,188 40,188 4,74" fill="#FDF2D0" stroke="#2E6F3E" stroke-width="3.8"/>
+            <path fill="#2E6F3E" fill-rule="evenodd" d="M98.5,76Q97,77 93,75Q89,73 87.5,62Q86,51 88.5,43Q91,35 96.5,30Q102,25 107.5,30Q113,35 115.5,41.5Q118,48 115.5,52Q113,56 110,49Q107,42 104.5,39Q102,36 99.5,35.5Q97,35 95,37Q93,39 91.5,46Q90,53 95,64Q100,75 98.5,76Z M117.5,70Q117,76 113.5,75Q110,74 110.5,71Q111,68 120,55.5Q129,43 132.5,47Q136,51 139,59Q142,67 137.5,66.5Q133,66 130,60.5Q127,55 122.5,59.5Q118,64 117.5,70Z M70.5,124Q69,125 65.5,125Q62,125 58.5,121.5Q55,118 53,112Q51,106 51,98Q51,90 56,75.5Q61,61 67,53Q73,45 77.5,51.5Q82,58 83,64.5Q84,71 82,71Q80,71 78.5,73.5Q77,76 76.5,70Q76,64 73,60.5Q70,57 69,57.5Q68,58 64.5,68.5Q61,79 62,92.5Q63,106 61.5,113Q60,120 66,121.5Q72,123 70.5,124Z M133,83Q127,84 126,81.5Q125,79 127,78Q129,77 132,77Q135,77 137,79.5Q139,82 133,83Z M153.5,139Q143,143 127.5,139Q112,135 103.5,135Q95,135 99,132Q103,129 108,127.5Q113,126 118.5,126Q124,126 136.5,131Q149,136 155.5,134Q162,132 164.5,127Q167,122 167.5,116.5Q168,111 164,105Q160,99 153.5,97Q147,95 139.5,101.5Q132,108 131,104.5Q130,101 135,94.5Q140,88 148,86.5Q156,85 159.5,86.5Q163,88 166.5,92Q170,96 172,101Q174,106 174,112Q174,118 172.5,122.5Q171,127 167.5,131Q164,135 153.5,139Z M64,141Q56,143 47,141Q38,139 32,131.5Q26,124 26,118.5Q26,113 28,108Q30,103 33.5,98.5Q37,94 42,91Q47,88 41,99Q35,110 35.5,115.5Q36,121 40.5,126.5Q45,132 49,134Q53,136 59.5,136.5Q66,137 72,134.5Q78,132 83,127Q88,122 90.5,123Q93,124 82.5,131.5Q72,139 64,141Z M87,143Q85,149 83,148.5Q81,148 83,142.5Q85,137 90.5,130.5Q96,124 97.5,124Q99,124 94,130.5Q89,137 87,143Z"/>
+            <path fill="#1B85D1" stroke="#183459" stroke-width="1" d="M68,77 L74,73 L68,116 L60,122 Z M131,77 L125,73 L131,116 L139,122 Z"/>
+            <path fill="#4C4A94" stroke="#183459" stroke-width="1" d="M60,122 L68,114 Q84,108 100,117 Q116,108 131,114 L139,122 Q118,125 100,122 Q82,125 60,122 Z"/>
+            <path fill="#FFFFFF" stroke="#183459" stroke-width="1.2" d="M74,72 Q88,69 100,76 L100,117 Q85,109 68,114 Z M125,72 Q111,69 100,76 L100,117 Q115,109 131,114 Z"/>
+            <path fill="#111111" d="M81.5,103.5Q84,109 79,105.5Q74,102 72,97.5Q70,93 70,90Q70,87 72,90.5Q74,94 76.5,96Q79,98 81.5,103.5Z"/>
+            <path fill="#F4DF2A" d="M100.5,104Q97,105 93.5,104Q90,103 90,101.5Q90,100 90.5,99.5Q91,99 93,99.5Q95,100 95.5,98.5Q96,97 93,94Q90,91 85.5,88.5Q81,86 80.5,85Q80,84 81.5,84Q83,84 85.5,85.5Q88,87 90,87Q92,87 94.5,88.5Q97,90 99,89Q101,88 103,89.5Q105,91 106.5,91Q108,91 109,90Q110,89 108.5,87Q107,85 108.5,85Q110,85 110.5,87Q111,89 110,90.5Q109,92 107.5,93Q106,94 104,94Q102,94 99.5,96Q97,98 97.5,99.5Q98,101 100.5,100Q103,99 103.5,101Q104,103 100.5,104Z"/>
+            <path fill="#14A3B8" d="M99,87Q98,88 96,87Q94,86 95,85Q96,84 98,85Q100,86 99,87Z"/>
+            <path fill="#C92A2A" d="M83,80Q83,83 81.5,82Q80,81 80.5,77.5Q81,74 82,75.5Q83,77 83,80Z"/>
+            <text x="100" y="169" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="11.8" letter-spacing="0.2" fill="#111111">STIKES FATMAWATI</text>
+          </svg>
+          <div>
+            <div style="font-size:0.74rem; font-weight:800; text-transform:uppercase; letter-spacing:0.05em; color:#1580B8;">
+              Program Studi S1 Keperawatan • STIKes Fatmawati Jakarta
+            </div>
+            <h3 style="font-size:1.06rem; margin-top:2px;">Tim Penyusun Media Edukasi</h3>
+          </div>
         </div>
-        <h3 style="font-size:1.05rem; margin-top:2px;">Tim Penyusun Media Edukasi</h3>
         <div class="team-grid">
           <div class="member-card">
-            <div class="member-badge" style="background:#0284C7;">BF</div>
+            <div class="member-badge" style="background:#1580B8;">BF</div>
             <div>
               <div style="font-weight:800; font-size:0.9rem;">Bagas Fahrel</div>
               <div style="font-size:0.78rem; color:var(--text-sub); font-weight:700;">NIM: 2403014</div>
             </div>
           </div>
           <div class="member-card">
-            <div class="member-badge" style="background:#10B981;">FA</div>
+            <div class="member-badge" style="background:#14B88A;">FA</div>
             <div>
               <div style="font-weight:800; font-size:0.9rem;">Fahmi Ardhika</div>
               <div style="font-size:0.78rem; color:var(--text-sub); font-weight:700;">NIM: 2403024</div>
             </div>
           </div>
           <div class="member-card">
-            <div class="member-badge" style="background:#F59E0B;">NZ</div>
+            <div class="member-badge" style="background:#F5B841;">NZ</div>
             <div>
               <div style="font-weight:800; font-size:0.9rem;">Noval Zaki</div>
               <div style="font-size:0.78rem; color:var(--text-sub); font-weight:700;">NIM: 2403056</div>
@@ -1850,6 +1876,23 @@ function populateFemaleVoices() {
   pool.sort((a, b) => rankFemaleVoice(b) - rankFemaleVoice(a));
   const sel = document.getElementById('voSelect');
   sel.innerHTML = pool.map(v => `<option value="${v.name}">${v.name}</option>`).join('');
+
+  const topName = (pool[0] && pool[0].name || '').toLowerCase();
+  const hint = document.getElementById('voRoboticHint');
+  if (hint) {
+    const isLocalRobotic = topName.includes('andika') || (!topName.includes('gadis') && !topName.includes('google') && !topName.includes('damayanti'));
+    hint.style.display = isLocalRobotic ? 'block' : 'none';
+  }
+}
+
+if ('speechSynthesis' in window) {
+  populateFemaleVoices();
+  window.speechSynthesis.onvoiceschanged = populateFemaleVoices;
+}
+
+function setVoRate(val) {
+  S.voRate = Number(val);
+  document.getElementById('lblVoSpeed').textContent = S.voRate.toFixed(2) + 'x';
 }
 
 if ('speechSynthesis' in window) {
@@ -2913,38 +2956,40 @@ function drawHeartSim(ph, eff, dtSec) {
 }
 
 function masterLoop(ts) {
-  if (!lastTs) lastTs = ts;
-  const dtSec = Math.min(0.05, (ts - lastTs) / 1000);
-  lastTs = ts;
+  try {
+    if (!lastTs) lastTs = ts;
+    const dtSec = Math.min(0.05, (ts - lastTs) / 1000);
+    lastTs = ts;
 
-  const eff = S.closed ? 'normal' : S.cond;
-  const hr = VITALS[eff].hr, rr = VITALS[eff].rr;
-  const beatDur = 60 / hr;
+    const eff = S.closed ? 'normal' : S.cond;
+    const hr = VITALS[eff].hr, rr = VITALS[eff].rr;
+    const beatDur = 60 / hr;
 
-  const prevP = cardiacPhase;
-  cardiacPhase = (cardiacPhase + dtSec * (hr / 60)) % 1;
+    const prevP = cardiacPhase;
+    cardiacPhase = (cardiacPhase + dtSec * (hr / 60)) % 1;
 
-  if (prevP < 0.23 && cardiacPhase >= 0.23) triggerS1(eff, S.spot);
-  if (prevP < 0.27 && cardiacPhase >= 0.27) triggerMurmur(eff, S.spot, beatDur);
-  if (prevP < 0.52 && cardiacPhase >= 0.52) triggerS2(eff, S.spot, false);
-  if (eff === 'asd' && prevP < 0.60 && cardiacPhase >= 0.60) triggerS2(eff, S.spot, true);
+    if (prevP < 0.23 && cardiacPhase >= 0.23) triggerS1(eff, S.spot);
+    if (prevP < 0.27 && cardiacPhase >= 0.27) triggerMurmur(eff, S.spot, beatDur);
+    if (prevP < 0.52 && cardiacPhase >= 0.52) triggerS2(eff, S.spot, false);
+    if (eff === 'asd' && prevP < 0.60 && cardiacPhase >= 0.60) triggerS2(eff, S.spot, true);
 
-  const prevR = respPhase;
-  respPhase = (respPhase + dtSec * (rr / 60)) % 1;
-  if (prevR > respPhase) triggerBreath(eff);
+    const prevR = respPhase;
+    respPhase = (respPhase + dtSec * (rr / 60)) % 1;
+    if (prevR > respPhase) triggerBreath(eff);
 
-  if (!S.simPaused) simPhase = (simPhase + dtSec * ((eff === 'normal' ? 78 : hr) / 60) * S.simSpeed) % 1;
+    if (!S.simPaused) simPhase = (simPhase + dtSec * ((eff === 'normal' ? 78 : hr) / 60) * S.simSpeed) % 1;
 
-  const hb = (cardiacPhase >= 0.22 && cardiacPhase < 0.52) ? Math.sin(((cardiacPhase - 0.22) / 0.30) * Math.PI) : 0;
-  document.getElementById('torsoHeart').style.transform = `scale(${(1 + hb * 0.055).toFixed(3)})`;
+    const hb = (cardiacPhase >= 0.22 && cardiacPhase < 0.52) ? Math.sin(((cardiacPhase - 0.22) / 0.30) * Math.PI) : 0;
+    document.getElementById('torsoHeart').style.transform = `scale(${(1 + hb * 0.055).toFixed(3)})`;
 
-  const lw = Math.sin(respPhase * Math.PI * 2);
-  document.getElementById('torsoLungs').style.transform = `scale(${(1 + lw * (eff === 'vsd' ? 0.048 : 0.028)).toFixed(3)}, ${(1 + lw * (eff === 'vsd' ? 0.036 : 0.022)).toFixed(3)})`;
-  document.getElementById('torsoDiaphragm').setAttribute('transform', `translate(0, ${(lw * 3.2).toFixed(1)})`);
-  document.getElementById('torsoRibs').setAttribute('opacity', (eff === 'vsd' || eff === 'eisen') ? (0.48 + Math.max(0, lw) * 0.38).toFixed(2) : '0.65');
+    const lw = Math.sin(respPhase * Math.PI * 2);
+    document.getElementById('torsoLungs').style.transform = `scale(${(1 + lw * (eff === 'vsd' ? 0.048 : 0.028)).toFixed(3)}, ${(1 + lw * (eff === 'vsd' ? 0.036 : 0.022)).toFixed(3)})`;
+    document.getElementById('torsoDiaphragm').setAttribute('transform', `translate(0, ${(lw * 3.2).toFixed(1)})`);
+    document.getElementById('torsoRibs').setAttribute('opacity', (eff === 'vsd' || eff === 'eisen') ? (0.48 + Math.max(0, lw) * 0.38).toFixed(2) : '0.65');
 
-  drawMonitor(cardiacPhase, eff);
-  drawHeartSim(simPhase, eff, dtSec);
+    drawMonitor(cardiacPhase, eff);
+    drawHeartSim(simPhase, eff, dtSec);
+  } catch (e) {}
   requestAnimationFrame(masterLoop);
 }
 
@@ -2953,11 +2998,13 @@ function renderAll() {
 }
 
 window.onload = function () {
-  setupHiDPI(mCanvas, 460, 124);
-  setupHiDPI(hCanvas, 760, 500);
-  syncTorso();
-  renderAll();
-  requestAnimationFrame(masterLoop);
+  try {
+    setupHiDPI(mCanvas, 460, 124);
+    setupHiDPI(hCanvas, 760, 500);
+    syncTorso();
+    renderAll();
+    requestAnimationFrame(masterLoop);
+  } catch (e) {}
 };
 </script>
 </body>
