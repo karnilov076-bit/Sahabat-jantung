@@ -1,0 +1,2964 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+<meta name="color-scheme" content="light only">
+<title>Sahabat Jantung — Mengenal ASD &amp; VSD: Rahasia Rumah Jantungku</title>
+<style>
+  :root {
+    color-scheme: light only;
+    --bg-page: #F8FAFC;
+    --bg-card: #FFFFFF;
+    --bg-soft: #F1F5F9;
+    --border-soft: #E2E8F0;
+    --border-mid: #CBD5E1;
+
+    --sky: #0284C7;
+    --sky-bright: #0EA5E9;
+    --sky-tint: #E8F4FC;
+    --sky-border: #BAE6FD;
+
+    --coral: #EF4444;
+    --coral-dark: #E11D48;
+    --coral-tint: #FEF2F2;
+    --coral-border: #FECACA;
+
+    --emerald: #10B981;
+    --emerald-dark: #059669;
+    --emerald-tint: #ECFDF5;
+    --emerald-border: #A7F3D0;
+
+    --amber: #F59E0B;
+    --amber-dark: #B45309;
+    --amber-tint: #FFFBEB;
+    --amber-border: #FDE68A;
+
+    --violet: #7C3AED;
+    --violet-tint: #F5F3FF;
+    --violet-border: #DDD6FE;
+
+    --text-main: #1E293B;
+    --text-sub: #475569;
+    --text-muted: #64748B;
+
+    --shadow-card: 0 6px 24px rgba(15, 23, 42, 0.05), 0 1px 4px rgba(15, 23, 42, 0.04);
+    --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.04);
+    --r-sm: 12px;
+    --r-md: 18px;
+    --r-lg: 24px;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  html, body {
+    background-color: #F8FAFC !important;
+    color: #1E293B !important;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.55;
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  body.large-text { font-size: 18px; }
+
+  .ico {
+    width: 17px;
+    height: 17px;
+    stroke: currentColor;
+    fill: none;
+    stroke-width: 2.2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    flex-shrink: 0;
+  }
+
+  /* ==================== TOP BAR & LOGO STIKES FATMAWATI ==================== */
+  .topbar {
+    background: #FFFFFF;
+    border-bottom: 1.5px solid var(--border-soft);
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    box-shadow: 0 2px 12px rgba(15, 23, 42, 0.04);
+  }
+
+  .topbar-inner {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 10px 18px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px 14px;
+  }
+
+  .brand-lockup {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .stikes-emblem {
+    width: 58px;
+    height: 58px;
+    flex-shrink: 0;
+  }
+
+  .brand-title {
+    font-size: 1.12rem;
+    font-weight: 800;
+    color: var(--text-main);
+    letter-spacing: -0.01em;
+    line-height: 1.2;
+  }
+
+  .brand-sub {
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--sky);
+    margin-top: 2px;
+  }
+
+  .toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .persp-switch {
+    display: inline-flex;
+    background: var(--bg-soft);
+    border: 1.5px solid var(--border-soft);
+    border-radius: 999px;
+    padding: 3px;
+  }
+
+  .persp-btn {
+    border: none;
+    background: transparent;
+    color: var(--text-sub);
+    font-size: 0.79rem;
+    font-weight: 700;
+    padding: 6px 12px;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+
+  .persp-btn.active {
+    background: var(--sky);
+    color: #FFFFFF;
+    box-shadow: 0 2px 6px rgba(2, 132, 199, 0.28);
+  }
+
+  .tool-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: var(--sky-tint);
+    color: #0369A1;
+    border: 1.5px solid var(--sky-border);
+    border-radius: 999px;
+    padding: 6px 13px;
+    font-size: 0.79rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.18s ease;
+  }
+
+  .tool-btn:hover { background: #D7EEFC; }
+  .tool-btn.on-emerald { background: var(--emerald-tint); color: var(--emerald-dark); border-color: var(--emerald-border); }
+  .tool-btn.on-amber { background: var(--amber-tint); color: var(--amber-dark); border-color: var(--amber-border); }
+
+  .vo-pill-group {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: var(--amber-tint);
+    border: 1.5px solid var(--amber-border);
+    border-radius: 999px;
+    padding: 4px 10px;
+    font-size: 0.76rem;
+    font-weight: 700;
+    color: var(--amber-dark);
+  }
+
+  .vo-pill-group select {
+    border: 1px solid var(--amber-border);
+    background: #FFFFFF;
+    color: var(--text-main);
+    border-radius: 999px;
+    padding: 3px 8px;
+    font-size: 0.74rem;
+    font-weight: 700;
+    max-width: 155px;
+    cursor: pointer;
+  }
+
+  .vo-speed-btn {
+    border: 1px solid var(--amber-border);
+    background: #FFFFFF;
+    color: var(--amber-dark);
+    border-radius: 999px;
+    padding: 3px 8px;
+    font-size: 0.73rem;
+    font-weight: 800;
+    cursor: pointer;
+  }
+
+  /* ==================== CONTAINER & HERO BANNER ==================== */
+  .container {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 18px 16px 52px;
+  }
+
+  .hero-banner {
+    background: linear-gradient(135deg, #E8F4FC 0%, #F4F9FC 52%, #FEF5E7 100%);
+    border: 1.5px solid var(--sky-border);
+    border-radius: var(--r-lg);
+    padding: 24px 26px 20px;
+    box-shadow: var(--shadow-card);
+    margin-bottom: 18px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero-grid {
+    display: grid;
+    grid-template-columns: 1.35fr 0.65fr;
+    gap: 18px;
+    align-items: center;
+  }
+
+  @media (max-width: 820px) {
+    .hero-grid { grid-template-columns: 1fr; }
+  }
+
+  .hero-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    background: #FFFFFF;
+    color: #0369A1;
+    border: 1px solid var(--sky-border);
+    border-radius: 999px;
+    padding: 6px 14px;
+    font-size: 0.79rem;
+    font-weight: 700;
+    box-shadow: 0 2px 6px rgba(2, 132, 199, 0.08);
+    margin-bottom: 12px;
+  }
+
+  .hero-headline {
+    font-size: clamp(1.55rem, 3.1vw, 2.2rem);
+    font-weight: 800;
+    color: var(--text-main);
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+    margin-bottom: 10px;
+  }
+
+  .hero-headline .hl-coral { color: var(--coral); }
+  .hero-headline .hl-blue { color: var(--sky); }
+
+  .hero-desc {
+    font-size: 0.96rem;
+    color: var(--text-sub);
+    max-width: 650px;
+    line-height: 1.6;
+  }
+
+  .hero-art {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  /* ==================== 5 NAVIGATION PILLS ==================== */
+  .nav-pills {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 9px;
+    margin-top: 18px;
+    padding-top: 16px;
+    border-top: 1px solid rgba(186, 230, 253, 0.75);
+  }
+
+  @media (max-width: 860px) {
+    .nav-pills { grid-template-columns: repeat(2, 1fr); }
+    .nav-pills .nav-btn:last-child { grid-column: span 2; }
+  }
+
+  .nav-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+    background: #FFFFFF;
+    border: 1.5px solid var(--border-soft);
+    border-radius: var(--r-md);
+    padding: 10px 13px;
+    text-align: left;
+    cursor: pointer;
+    box-shadow: var(--shadow-sm);
+    transition: all 0.2s ease;
+  }
+
+  .nav-btn:hover { border-color: var(--sky); transform: translateY(-1px); }
+
+  .nav-btn.active {
+    background: var(--sky);
+    border-color: var(--sky);
+    color: #FFFFFF;
+    box-shadow: 0 6px 16px rgba(2, 132, 199, 0.24);
+  }
+
+  .nav-step {
+    font-size: 0.69rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--sky);
+  }
+
+  .nav-btn.active .nav-step { color: #E0F2FE; }
+  .nav-title { font-size: 0.85rem; font-weight: 700; line-height: 1.25; }
+
+  /* ==================== PANELS, CARDS & TUTORIAL STRIP ==================== */
+  .panel { display: none; animation: fadeIn 0.24s ease; }
+  .panel.active { display: block; }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(4px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .card {
+    background: #FFFFFF;
+    border: 1.5px solid var(--border-soft);
+    border-radius: var(--r-lg);
+    padding: 20px 22px;
+    box-shadow: var(--shadow-card);
+    margin-bottom: 16px;
+  }
+
+  .tut-strip {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    background: var(--amber-tint);
+    border: 1.5px solid var(--amber-border);
+    border-left: 5px solid var(--amber);
+    border-radius: var(--r-md);
+    padding: 11px 15px;
+    margin-bottom: 16px;
+  }
+
+  .tut-items {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 14px;
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: var(--text-main);
+  }
+
+  .tut-tag {
+    font-size: 0.7rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    background: var(--amber);
+    color: #FFFFFF;
+    padding: 3px 9px;
+    border-radius: 999px;
+    letter-spacing: 0.04em;
+  }
+
+  .tut-dot {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 19px;
+    height: 19px;
+    border-radius: 50%;
+    background: #FFFFFF;
+    border: 1.5px solid var(--amber);
+    color: var(--amber-dark);
+    font-size: 0.71rem;
+    font-weight: 800;
+    margin-right: 4px;
+  }
+
+  .btn-read {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: var(--sky);
+    color: #FFFFFF;
+    border: none;
+    border-radius: 999px;
+    padding: 8px 15px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 3px 10px rgba(2, 132, 199, 0.22);
+    transition: background-color 0.2s;
+    flex-shrink: 0;
+  }
+
+  .btn-read:hover { background: #0369A1; }
+  .btn-read.speaking { background: var(--coral); box-shadow: 0 3px 10px rgba(239, 68, 68, 0.26); }
+
+  /* 3 Micro Intro Cards */
+  .micro-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin-bottom: 16px;
+  }
+
+  @media (max-width: 760px) { .micro-grid { grid-template-columns: 1fr; } }
+
+  .micro-card {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: #FFFFFF;
+    border: 1.5px solid var(--border-soft);
+    border-radius: var(--r-md);
+    padding: 12px 14px;
+    box-shadow: var(--shadow-sm);
+  }
+
+  .micro-card.m-emerald { border-left: 4px solid var(--emerald); background: linear-gradient(90deg, var(--emerald-tint) 0%, #FFFFFF 38%); }
+  .micro-card.m-sky { border-left: 4px solid var(--sky); background: linear-gradient(90deg, var(--sky-tint) 0%, #FFFFFF 38%); }
+  .micro-card.m-coral { border-left: 4px solid var(--coral); background: linear-gradient(90deg, var(--coral-tint) 0%, #FFFFFF 38%); }
+
+  .micro-title { font-size: 0.87rem; font-weight: 800; color: var(--text-main); margin-bottom: 2px; }
+  .micro-text { font-size: 0.79rem; color: var(--text-sub); line-height: 1.38; }
+
+  .split {
+    display: grid;
+    grid-template-columns: 1.04fr 0.96fr;
+    gap: 18px;
+    align-items: start;
+  }
+
+  .split-sim {
+    display: grid;
+    grid-template-columns: 1.26fr 0.74fr;
+    gap: 18px;
+    align-items: start;
+  }
+
+  @media (max-width: 900px) {
+    .split, .split-sim { grid-template-columns: 1fr; }
+  }
+
+  .pill-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+
+  .pill {
+    border: 1.5px solid var(--border-soft);
+    background: var(--bg-soft);
+    color: var(--text-main);
+    border-radius: 999px;
+    padding: 8px 15px;
+    font-size: 0.82rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.18s ease;
+  }
+
+  .pill:hover { border-color: var(--sky); }
+  .pill.on-emerald { background: var(--emerald); color: #FFF; border-color: var(--emerald); }
+  .pill.on-sky { background: var(--sky); color: #FFF; border-color: var(--sky); }
+  .pill.on-coral { background: var(--coral); color: #FFF; border-color: var(--coral); }
+  .pill.on-violet { background: var(--violet); color: #FFF; border-color: var(--violet); }
+  .pill.on-amber { background: var(--amber); color: #FFF; border-color: var(--amber); }
+
+  .stage {
+    background: linear-gradient(180deg, #FFFFFF 0%, #F0F8FF 100%);
+    border: 1.5px solid var(--border-soft);
+    border-radius: var(--r-md);
+    padding: 14px;
+  }
+
+  .callout {
+    background: var(--emerald-tint);
+    border: 1px solid var(--emerald-border);
+    border-left: 4px solid var(--emerald);
+    border-radius: var(--r-sm);
+    padding: 12px 14px;
+    font-size: 0.88rem;
+    color: var(--text-main);
+    margin-bottom: 12px;
+  }
+
+  .callout.sky { background: var(--sky-tint); border-color: var(--sky-border); border-left-color: var(--sky); }
+  .callout.coral { background: var(--coral-tint); border-color: var(--coral-border); border-left-color: var(--coral); }
+  .callout.amber { background: var(--amber-tint); border-color: var(--amber-border); border-left-color: var(--amber); }
+  .callout.violet { background: var(--violet-tint); border-color: var(--violet-border); border-left-color: var(--violet); }
+
+  /* ==================== SECTION 1: TORSO X-RAY & MONITOR ==================== */
+  .xray-bar {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #FFFFFF;
+    border: 1.5px solid var(--border-soft);
+    border-radius: var(--r-sm);
+    padding: 8px 12px;
+    margin-bottom: 10px;
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: var(--text-sub);
+  }
+
+  .xray-bar input[type="range"] { flex: 1; accent-color: var(--sky); cursor: pointer; }
+
+  .torso-svg {
+    width: 100%;
+    max-width: 390px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    user-select: none;
+  }
+
+  .spot-hit { cursor: pointer; }
+  .stetho-ring { transition: transform 0.36s cubic-bezier(0.22, 1, 0.36, 1); pointer-events: none; }
+
+  @keyframes sweatFall {
+    0% { transform: translateY(0); opacity: 0; }
+    25% { opacity: 0.95; }
+    85% { transform: translateY(14px); opacity: 0.85; }
+    100% { transform: translateY(18px); opacity: 0; }
+  }
+  .sweat-drop { animation: sweatFall 1.4s ease-in infinite; }
+
+  /* ROCK-STEADY MONITOR */
+  .monitor-box {
+    background: #0F172A;
+    color: #F8FAFC;
+    border-radius: var(--r-md);
+    padding: 15px;
+    border: 1.5px solid #1E293B;
+    box-shadow: 0 10px 26px rgba(15, 23, 42, 0.14);
+    margin-bottom: 13px;
+    transform: none !important;
+  }
+
+  .mon-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
+  }
+
+  .mon-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 0.74rem;
+    font-weight: 800;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: #93C5FD;
+  }
+
+  .mon-led { width: 8px; height: 8px; border-radius: 50%; background: #475569; }
+  .mon-led.on { background: #10B981; box-shadow: 0 0 8px #10B981; }
+
+  .mon-badge {
+    font-size: 0.72rem;
+    font-weight: 700;
+    color: #E0F2FE;
+    background: rgba(14, 165, 233, 0.25);
+    border: 1px solid rgba(186, 230, 253, 0.3);
+    padding: 3px 10px;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+
+  .vitals-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin-bottom: 11px;
+  }
+
+  .vital-cell {
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 7px 9px;
+    text-align: center;
+  }
+
+  .vital-k { font-size: 0.66rem; color: #94A3B8; font-weight: 700; text-transform: uppercase; }
+  .vital-v { font-size: 1.24rem; font-weight: 800; margin-top: 2px; font-variant-numeric: tabular-nums; }
+
+  canvas#monCanvas {
+    width: 100%;
+    height: 124px;
+    background: #09111E;
+    border-radius: 12px;
+    border: 1px solid #1E293B;
+    display: block;
+  }
+
+  .mon-foot {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 6px;
+    font-size: 0.7rem;
+    color: #94A3B8;
+    margin-top: 6px;
+    font-weight: 600;
+  }
+
+  .stetho-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    margin-top: 11px;
+  }
+
+  .btn-stetho {
+    flex: 1 1 165px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    background: var(--emerald);
+    color: #FFFFFF;
+    border: none;
+    border-radius: 999px;
+    padding: 10px 16px;
+    font-size: 0.84rem;
+    font-weight: 800;
+    cursor: pointer;
+    transition: background-color 0.2s;
+  }
+
+  .btn-stetho:hover { background: var(--emerald-dark); }
+  .btn-stetho.playing { background: var(--coral); }
+
+  .vol-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    background: rgba(255, 255, 255, 0.08);
+    padding: 6px 12px;
+    border-radius: 999px;
+    font-size: 0.74rem;
+    color: #E2E8F0;
+    font-weight: 700;
+  }
+
+  .vol-pill input[type="range"] { width: 78px; accent-color: #10B981; cursor: pointer; }
+
+  .spot-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+    margin-bottom: 11px;
+  }
+
+  .spot-btn {
+    background: #FFFFFF;
+    border: 1.5px solid var(--border-soft);
+    border-radius: var(--r-sm);
+    padding: 9px 11px;
+    text-align: left;
+    font-size: 0.79rem;
+    font-weight: 700;
+    color: var(--text-main);
+    cursor: pointer;
+    transition: all 0.16s;
+  }
+
+  .spot-btn:hover { border-color: var(--sky); }
+  .spot-btn.active { background: var(--sky-tint); border-color: var(--sky); color: #0369A1; }
+
+  /* ==================== SECTION 2: 4-CHAMBER & 4-VALVE SIMULATOR ==================== */
+  .sim-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 13px;
+  }
+
+  canvas#simCanvas {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 760 / 500;
+    display: block;
+    margin: 0 auto;
+    cursor: pointer;
+  }
+
+  .legend-bar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px;
+    margin-top: 9px;
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: var(--text-sub);
+  }
+
+  .dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    display: inline-block;
+    margin-right: 5px;
+    vertical-align: -1px;
+  }
+
+  .occ-row { display: none; justify-content: center; margin-top: 11px; }
+
+  .btn-occ {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    background: #FFFFFF;
+    color: var(--emerald-dark);
+    border: 2px solid var(--emerald);
+    border-radius: 999px;
+    padding: 8px 18px;
+    font-size: 0.82rem;
+    font-weight: 800;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+
+  .btn-occ:hover { background: var(--emerald-tint); }
+  .btn-occ.active { background: var(--emerald); color: #FFFFFF; }
+
+  .chip-row { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 11px; }
+
+  .a-chip {
+    background: #FFFFFF;
+    border: 1.5px solid var(--border-soft);
+    border-radius: 999px;
+    padding: 6px 12px;
+    font-size: 0.77rem;
+    font-weight: 700;
+    color: var(--text-main);
+    cursor: pointer;
+    transition: all 0.16s;
+  }
+
+  .a-chip:hover { border-color: var(--amber); }
+  .a-chip.active { background: var(--amber-tint); border-color: var(--amber); color: var(--amber-dark); }
+
+  /* ==================== SECTION 3: PATHOPHYSIOLOGY ==================== */
+  .flow-row {
+    display: flex;
+    align-items: stretch;
+    gap: 6px;
+    margin-bottom: 14px;
+  }
+
+  @media (max-width: 820px) {
+    .flow-row { flex-direction: column; }
+    .f-arr { transform: rotate(90deg); margin: 2px auto; }
+  }
+
+  .f-card {
+    flex: 1;
+    background: #FFFFFF;
+    border: 1.5px solid var(--border-soft);
+    border-radius: var(--r-md);
+    padding: 11px;
+    cursor: pointer;
+    transition: all 0.2s;
+    text-align: center;
+  }
+
+  .f-card:hover { border-color: var(--sky); }
+  .f-card.active { background: var(--sky-tint); border-color: var(--sky); box-shadow: var(--shadow-sm); }
+  .f-card.late.active { background: var(--coral-tint); border-color: var(--coral); }
+
+  .f-ico { width: 32px; height: 32px; margin: 0 auto 5px; display: block; }
+  .f-lbl { font-size: 0.8rem; font-weight: 800; line-height: 1.25; }
+  .f-arr { width: 18px; height: 18px; align-self: center; flex-shrink: 0; color: var(--sky); }
+
+  .hemo-card {
+    background: var(--bg-soft);
+    border: 1.5px solid var(--border-soft);
+    border-radius: var(--r-md);
+    padding: 15px;
+  }
+
+  .h-row { margin-bottom: 11px; }
+  .h-row:last-child { margin-bottom: 0; }
+  .h-head { display: flex; justify-content: space-between; font-size: 0.81rem; font-weight: 700; margin-bottom: 4px; }
+  .h-track { width: 100%; height: 11px; background: #E2E8F0; border-radius: 999px; overflow: hidden; }
+  .h-fill { height: 100%; border-radius: 999px; transition: width 0.45s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.35s; }
+
+  /* ==================== SECTION 4: SYMPTOMS & HEART FAILURE RADAR ==================== */
+  .sym-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 11px;
+    margin-bottom: 14px;
+  }
+
+  @media (max-width: 700px) { .sym-grid { grid-template-columns: 1fr; } }
+
+  .sym-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 11px;
+    background: #FFFFFF;
+    border: 1.5px solid var(--border-soft);
+    border-radius: var(--r-md);
+    padding: 13px;
+  }
+
+  .sym-ico {
+    width: 40px;
+    height: 40px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .act-panel {
+    display: grid;
+    grid-template-columns: 145px 1fr;
+    gap: 16px;
+    align-items: center;
+    background: var(--sky-tint);
+    border: 1.5px solid var(--sky-border);
+    border-radius: var(--r-md);
+    padding: 15px;
+    margin-bottom: 20px;
+  }
+
+  @media (max-width: 680px) { .act-panel { grid-template-columns: 1fr; text-align: center; } }
+
+  .ross-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin-bottom: 12px;
+  }
+
+  @media (max-width: 780px) { .ross-grid { grid-template-columns: repeat(2, 1fr); } }
+
+  .ross-card {
+    background: #FFFFFF;
+    border: 1.5px solid var(--border-soft);
+    border-radius: var(--r-md);
+    padding: 12px 10px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+
+  .ross-card:hover { border-color: var(--sky); transform: translateY(-2px); }
+  .ross-card.active { background: var(--amber-tint); border-color: var(--amber); box-shadow: var(--shadow-sm); }
+
+  .radar-stage {
+    background: linear-gradient(180deg, #FFFFFF 0%, #F0F8FF 100%);
+    border: 1.5px solid var(--border-soft);
+    border-radius: var(--r-md);
+    padding: 14px;
+    text-align: center;
+  }
+
+  .radar-needle {
+    transform-origin: 130px 124px;
+    transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .check-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    margin-bottom: 13px;
+  }
+
+  @media (max-width: 640px) { .check-grid { grid-template-columns: 1fr; } }
+
+  .chk-card {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #FFFFFF;
+    border: 1.5px solid var(--border-soft);
+    border-radius: var(--r-md);
+    padding: 10px 12px;
+    text-align: left;
+    cursor: pointer;
+    transition: all 0.18s;
+  }
+
+  .chk-card:hover { border-color: var(--sky); }
+  .chk-card.checked { background: var(--coral-tint); border-color: var(--coral); box-shadow: 0 4px 12px rgba(239, 68, 68, 0.13); }
+
+  .chk-ico {
+    width: 38px;
+    height: 38px;
+    border-radius: 11px;
+    background: var(--bg-soft);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .chk-card.checked .chk-ico { background: #FFFFFF; }
+
+  .triage-card {
+    display: grid;
+    grid-template-columns: 1fr 130px;
+    gap: 12px;
+    align-items: center;
+    border-radius: var(--r-md);
+    padding: 15px 16px;
+    border: 2px solid var(--emerald-border);
+    background: var(--emerald-tint);
+    transition: all 0.25s;
+  }
+
+  .triage-card.yellow { background: var(--amber-tint); border-color: var(--amber-border); }
+  .triage-card.red { background: var(--coral-tint); border-color: var(--coral-border); }
+  @media (max-width: 600px) { .triage-card { grid-template-columns: 1fr; } }
+
+  /* ==================== SECTION 5: QUIZ, TEAM & BIBLIOGRAPHY ==================== */
+  .quiz-box {
+    background: var(--bg-soft);
+    border: 1.5px solid var(--border-soft);
+    border-radius: var(--r-md);
+    padding: 15px;
+    margin-bottom: 12px;
+  }
+
+  .q-opt {
+    display: block;
+    width: 100%;
+    text-align: left;
+    background: #FFFFFF;
+    border: 1.5px solid var(--border-soft);
+    border-radius: var(--r-sm);
+    padding: 10px 13px;
+    margin-top: 8px;
+    font-size: 0.87rem;
+    font-weight: 600;
+    color: var(--text-main);
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+
+  .q-opt:hover { border-color: var(--sky); }
+  .q-opt.correct { background: var(--emerald-tint); border-color: var(--emerald); color: var(--emerald-dark); }
+  .q-opt.wrong { background: var(--coral-tint); border-color: var(--coral); color: var(--coral-dark); }
+  .q-fb { margin-top: 8px; font-size: 0.84rem; color: var(--text-sub); display: none; }
+
+  .team-box {
+    background: linear-gradient(135deg, #E8F4FC 0%, #FFFFFF 55%, #ECFDF5 100%);
+    border: 1.5px solid var(--sky-border);
+    border-radius: var(--r-md);
+    padding: 18px 20px;
+    margin-top: 18px;
+  }
+
+  .team-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin-top: 12px;
+  }
+
+  @media (max-width: 720px) { .team-grid { grid-template-columns: 1fr; } }
+
+  .member-card {
+    background: #FFFFFF;
+    border: 1.5px solid var(--border-soft);
+    border-radius: var(--r-sm);
+    padding: 11px 14px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    box-shadow: var(--shadow-sm);
+  }
+
+  .member-badge {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    color: #FFFFFF;
+    font-weight: 800;
+    font-size: 0.84rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .biblio-box {
+    background: #FFFFFF;
+    border: 1.5px solid var(--border-soft);
+    border-radius: var(--r-md);
+    padding: 13px 18px;
+    margin-top: 16px;
+    font-size: 0.78rem;
+    color: var(--text-sub);
+    box-shadow: var(--shadow-sm);
+  }
+
+  .biblio-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    font-weight: 800;
+    color: var(--text-main);
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    font-size: 0.76rem;
+  }
+
+  .biblio-list { margin-top: 10px; padding-left: 18px; line-height: 1.52; }
+  .biblio-list li { margin-bottom: 5px; }
+</style>
+</head>
+<body>
+
+<!-- ==================== TOP HEADER WITH OFFICIAL STIKES FATMAWATI LOGO ==================== -->
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand-lockup">
+      <!-- Official STIKes Fatmawati Pentagon Emblem Recreation -->
+      <svg class="stikes-emblem" viewBox="0 0 220 210" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Logo Resmi STIKes Fatmawati">
+        <!-- Cream-Yellow Pentagon Shield with Forest Green Border -->
+        <polygon points="110,12 198,78 164,186 56,186 22,78" fill="#FDF3D0" stroke="#2B6E36" stroke-width="4.5" stroke-linejoin="round"/>
+        <!-- Sweeping Forest-Green Calligraphic Leaf Flourishes -->
+        <path d="M98 144 C66 138, 42 114, 52 86 C60 66, 86 68, 92 88 C96 102, 82 114, 70 106 C62 100, 66 86, 78 88" fill="none" stroke="#2B6E36" stroke-width="6.5" stroke-linecap="round"/>
+        <path d="M104 148 C102 104, 102 64, 114 44 C122 32, 134 38, 128 54 C122 68, 108 72, 106 60" fill="none" stroke="#2B6E36" stroke-width="6.5" stroke-linecap="round"/>
+        <path d="M114 142 C126 102, 148 76, 166 86 C178 94, 172 112, 156 112 C142 112, 136 98, 148 92" fill="none" stroke="#2B6E36" stroke-width="6.5" stroke-linecap="round"/>
+        <path d="M118 148 C144 132, 174 128, 182 142 C188 152, 176 164, 160 158 C148 154, 146 142, 156 140" fill="none" stroke="#2B6E36" stroke-width="6.5" stroke-linecap="round"/>
+        <!-- Open Book (Blue Covers, White Pages, Dark Shadow Accent, Purple-Blue Base) -->
+        <path d="M68 134 L110 138 L152 134 L156 142 L110 146 L64 142 Z" fill="#4B3F8F"/>
+        <path d="M72 94 Q91 90 110 98 L110 136 Q91 130 70 134 Z" fill="#FFFFFF" stroke="#1D70B8" stroke-width="3.2" stroke-linejoin="round"/>
+        <path d="M148 94 Q129 90 110 98 L110 136 Q129 130 150 134 Z" fill="#FFFFFF" stroke="#1D70B8" stroke-width="3.2" stroke-linejoin="round"/>
+        <!-- Left Book Inner Page Fold Accent -->
+        <path d="M74 96 C78 112, 82 124, 92 132 L72 132 Z" fill="#1E293B"/>
+        <!-- Golden Florence Nightingale Lamp -->
+        <ellipse cx="110" cy="109" rx="13" ry="6" fill="#FACC15" stroke="#CA8A04" stroke-width="1.4"/>
+        <path d="M97 109 L89 102 L98 105 Z" fill="#FACC15" stroke="#CA8A04" stroke-width="1.2"/>
+        <path d="M123 107 C131 103, 132 115, 122 114" fill="none" stroke="#FACC15" stroke-width="2.6" stroke-linecap="round"/>
+        <ellipse cx="110" cy="104" rx="7.5" ry="3.2" fill="#0284C7"/>
+        <rect x="107" y="115" width="6" height="7" fill="#FACC15"/>
+        <rect x="101" y="122" width="18" height="3.5" rx="1.5" fill="#FACC15" stroke="#CA8A04" stroke-width="1"/>
+        <!-- Red Flame -->
+        <path d="M91 102 C88 94, 90 85, 93 80 C96 86, 97 95, 93 102 Z" fill="#DC2626"/>
+        <!-- Bold Black Text: STIKES FATMAWATI -->
+        <text x="110" y="173" font-family="Arial, Helvetica, sans-serif" font-size="14.2" font-weight="900" fill="#111827" text-anchor="middle" letter-spacing="0.3">STIKES FATMAWATI</text>
+      </svg>
+
+      <div>
+        <div class="brand-title">Sahabat Jantung</div>
+        <div class="brand-sub">Edukasi Pediatrik ASD &amp; VSD • STIKes Fatmawati</div>
+      </div>
+    </div>
+
+    <div class="toolbar">
+      <div class="persp-switch" role="group" aria-label="Pilih Mode Bahasa">
+        <button type="button" class="persp-btn active" id="btnAwam" onclick="setPerspective('family')">Mode Keluarga &amp; Anak</button>
+        <button type="button" class="persp-btn" id="btnMedis" onclick="setPerspective('medical')">Mode Medis &amp; Perawat</button>
+      </div>
+
+      <div class="vo-pill-group" title="Pengaturan Suara Pembaca Materi">
+        <span>Suara Pembaca:</span>
+        <select id="voSelect" aria-label="Pilih Suara Perempuan"></select>
+        <button type="button" class="vo-speed-btn" id="btnVoSpeed" onclick="toggleVoSpeed()">Santai 0.90x</button>
+      </div>
+
+      <button type="button" class="tool-btn on-emerald" id="btnSfx" onclick="toggleAudio()">
+        <svg class="ico" viewBox="0 0 24 24"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
+        <span id="lblSfx">Efek Suara: Aktif</span>
+      </button>
+
+      <button type="button" class="tool-btn" id="btnText" onclick="toggleText()">
+        <span style="font-weight:800;">Aa</span>
+        <span id="lblText">Huruf: Normal</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <!-- ==================== AIRY SKY-BLUE TO WARM CREAM HERO BANNER ==================== -->
+  <section class="hero-banner">
+    <div class="hero-grid">
+      <div>
+        <div class="hero-chip">
+          <svg class="ico" viewBox="0 0 24 24"><path d="M4.8 2.3A.3.3 0 1 0 5 2H4a2 2 0 0 0-2 2v5a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6V4a2 2 0 0 0-2-2h-1a.2.2 0 1 0 .3.3"/><path d="M8 15v1a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6v-4"/><circle cx="20" cy="10" r="2"/></svg>
+          <span>Infografis Interaktif Keperawatan Anak</span>
+        </div>
+
+        <h1 class="hero-headline">
+          Mengenal <span class="hl-coral">ASD &amp; VSD:</span><br>
+          <span class="hl-blue">Rahasia Rumah Jantungku</span>
+        </h1>
+
+        <p class="hero-desc" id="heroDesc">
+          Halo, Sahabat Hebat! Jantungmu bekerja seperti pompa pintar yang menjaga tubuh tetap kuat bermain dan belajar. Terkadang, di dinding rumah jantung ada “pintu kecil” sejak lahir bernama <strong>ASD</strong> atau <strong>VSD</strong>. Yuk, jelajahi cara kerjanya dengan tenang dan menyenangkan!
+        </p>
+      </div>
+
+      <!-- Cheerful Heart Mascot Illustration -->
+      <div class="hero-art">
+        <svg width="168" height="156" viewBox="0 0 168 156" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ilustrasi Rumah Jantung Sehat">
+          <circle cx="84" cy="78" r="70" fill="#FFFFFF" opacity="0.82"/>
+          <circle cx="84" cy="78" r="56" fill="#E8F4FC"/>
+          <!-- Friendly Heart -->
+          <path d="M84 128 C84 128 34 94 34 57 C34 40 47 28 63 28 C73 28 80 34 84 41 C88 34 95 28 105 28 C121 28 134 40 134 57 C134 94 84 128 84 128 Z" fill="#EF4444" stroke="#E11D48" stroke-width="2.5"/>
+          <path d="M48 48 C51 41 58 37 65 37" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" fill="none" opacity="0.75"/>
+          <circle cx="68" cy="66" r="4.5" fill="#1E293B"/><circle cx="69.5" cy="64.5" r="1.6" fill="#FFFFFF"/>
+          <circle cx="100" cy="66" r="4.5" fill="#1E293B"/><circle cx="101.5" cy="64.5" r="1.6" fill="#FFFFFF"/>
+          <ellipse cx="59" cy="75" rx="5.5" ry="3" fill="#FCA5A5"/>
+          <ellipse cx="109" cy="75" rx="5.5" ry="3" fill="#FCA5A5"/>
+          <path d="M75 80 Q84 88 93 80" stroke="#1E293B" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+        </svg>
+      </div>
+    </div>
+
+    <!-- 5 Section Navigation Pills -->
+    <nav class="nav-pills" aria-label="Pilih Bagian Materi">
+      <button type="button" class="nav-btn active" data-tab="t1" onclick="switchTab('t1')">
+        <span class="nav-step">Bagian 1</span>
+        <span class="nav-title">Kenalan, X-Ray &amp; Stetoskop</span>
+      </button>
+      <button type="button" class="nav-btn" data-tab="t2" onclick="switchTab('t2')">
+        <span class="nav-step">Bagian 2</span>
+        <span class="nav-title">Simulator 4 Katup Jantung</span>
+      </button>
+      <button type="button" class="nav-btn" data-tab="t3" onclick="switchTab('t3')">
+        <span class="nav-step">Bagian 3</span>
+        <span class="nav-title">Alur Patofisiologi 5 Tahap</span>
+      </button>
+      <button type="button" class="nav-btn" data-tab="t4" onclick="switchTab('t4')">
+        <span class="nav-step">Bagian 4</span>
+        <span class="nav-title">Gejala &amp; Radar Gagal Jantung</span>
+      </button>
+      <button type="button" class="nav-btn" data-tab="t5" onclick="switchTab('t5')">
+        <span class="nav-step">Bagian 5</span>
+        <span class="nav-title">Kuis Kasus, Tim &amp; Pustaka</span>
+      </button>
+    </nav>
+  </section>
+
+  <!-- ==================== BAGIAN 1: KENALAN, X-RAY & STETOSKOP ==================== -->
+  <section id="t1" class="panel active">
+    <div class="card">
+      <div class="tut-strip">
+        <div class="tut-items">
+          <span class="tut-tag">Panduan Singkat Cara Pakai</span>
+          <span><i class="tut-dot">1</i>Pilih kondisi jantung</span>
+          <span><i class="tut-dot">2</i>Geser X-Ray dada anak</span>
+          <span><i class="tut-dot">3</i>Klik 4 titik dada &amp; tekan Mulai Stetoskop</span>
+        </div>
+        <button type="button" class="btn-read" id="voBtn-t1" onclick="speakSection('t1')">
+          <svg class="ico" viewBox="0 0 24 24"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+          <span>Bacakan Materi</span>
+        </button>
+      </div>
+
+      <!-- 3 Visual Micro-Cards for Laypeople -->
+      <div class="micro-grid">
+        <div class="micro-card m-emerald">
+          <svg width="42" height="42" viewBox="0 0 42 42" fill="none">
+            <rect x="4" y="4" width="34" height="34" rx="10" fill="#ECFDF5"/>
+            <rect x="10" y="10" width="10" height="10" rx="3" fill="#0284C7"/>
+            <rect x="22" y="10" width="10" height="10" rx="3" fill="#EF4444"/>
+            <rect x="10" y="22" width="10" height="10" rx="3" fill="#0369A1"/>
+            <rect x="22" y="22" width="10" height="10" rx="3" fill="#E11D48"/>
+          </svg>
+          <div>
+            <div class="micro-title">1. Pompa Dua Sisi</div>
+            <div class="micro-text">Jantung punya 2 kamar atas (Serambi) dan 2 kamar bawah (Bilik) yang dipisahkan dinding sekat.</div>
+          </div>
+        </div>
+        <div class="micro-card m-sky">
+          <svg width="42" height="42" viewBox="0 0 42 42" fill="none">
+            <rect x="4" y="4" width="34" height="34" rx="10" fill="#E8F4FC"/>
+            <circle cx="15" cy="21" r="6" fill="#0284C7"/>
+            <circle cx="27" cy="21" r="6" fill="#EF4444"/>
+            <path d="M19 14 Q21 11 23 14" stroke="#10B981" stroke-width="2.2" stroke-linecap="round"/>
+          </svg>
+          <div>
+            <div class="micro-title">2. Darah Biru &amp; Darah Merah</div>
+            <div class="micro-text">Kanan mengirim darah biru ke paru untuk mengambil oksigen; Kiri memompa darah merah ke tubuh.</div>
+          </div>
+        </div>
+        <div class="micro-card m-coral">
+          <svg width="42" height="42" viewBox="0 0 42 42" fill="none">
+            <rect x="4" y="4" width="34" height="34" rx="10" fill="#FEF2F2"/>
+            <line x1="21" y1="9" x2="21" y2="17" stroke="#EF4444" stroke-width="3.5" stroke-linecap="round"/>
+            <line x1="21" y1="25" x2="21" y2="33" stroke="#EF4444" stroke-width="3.5" stroke-linecap="round"/>
+            <circle cx="21" cy="21" r="4" stroke="#7C3AED" stroke-width="2" stroke-dasharray="2 2"/>
+          </svg>
+          <div>
+            <div class="micro-title">3. Lubang Sekat ASD &amp; VSD</div>
+            <div class="micro-text">ASD adalah celah dinding atas (Serambi), sedangkan VSD adalah celah dinding bawah (Bilik).</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pill-row">
+        <button type="button" class="pill on-emerald" id="c1-normal" onclick="setCondition('normal')">Jantung Normal</button>
+        <button type="button" class="pill" id="c1-asd" onclick="setCondition('asd')">ASD (Sekat Atas)</button>
+        <button type="button" class="pill" id="c1-vsd" onclick="setCondition('vsd')">VSD (Sekat Bawah)</button>
+        <button type="button" class="pill" id="c1-eisen" onclick="setCondition('eisen')">Sindrom Eisenmenger</button>
+      </div>
+
+      <div class="split">
+        <!-- LEFT: Proportionate Pediatric SVG + X-Ray Slider -->
+        <div class="stage">
+          <div class="xray-bar">
+            <span>Tampilan Luar</span>
+            <input type="range" id="xrayRange" min="0" max="100" value="80" oninput="setXray(this.value)" aria-label="Slider X-Ray Dada Anak">
+            <span>X-Ray Rongga Dada</span>
+          </div>
+
+          <svg class="torso-svg" viewBox="0 0 380 430" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ilustrasi anatomi dada anak">
+            <defs>
+              <linearGradient id="skinG" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#FFE6D0"/>
+                <stop offset="100%" stop-color="#F5CCA3"/>
+              </linearGradient>
+              <linearGradient id="hairG" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#5A3A29"/>
+                <stop offset="100%" stop-color="#372116"/>
+              </linearGradient>
+              <linearGradient id="shirtG" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#BAE6FD"/>
+                <stop offset="100%" stop-color="#7DD3FC"/>
+              </linearGradient>
+              <linearGradient id="lungNorm" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#FECACA"/>
+                <stop offset="100%" stop-color="#FCA5A5"/>
+              </linearGradient>
+              <linearGradient id="lungWet" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#F87171"/>
+                <stop offset="100%" stop-color="#DC2626"/>
+              </linearGradient>
+              <linearGradient id="tHeartG" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#F87171"/>
+                <stop offset="100%" stop-color="#DC2626"/>
+              </linearGradient>
+            </defs>
+
+            <circle cx="190" cy="236" r="168" fill="#E8F4FC" opacity="0.9"/>
+
+            <!-- Full Neat Hair Back -->
+            <path d="M126 74 C122 24, 152 8, 190 8 C228 8, 258 24, 254 74 C253 92, 245 102, 236 102 L144 102 C135 102, 127 92, 126 74 Z" fill="url(#hairG)"/>
+
+            <!-- Neck & Ears -->
+            <rect x="174" y="106" width="32" height="28" rx="12" fill="url(#skinG)"/>
+            <ellipse cx="137" cy="74" rx="8.5" ry="11.5" fill="#F5CCA3" stroke="#E0B084" stroke-width="1.2"/>
+            <ellipse cx="243" cy="74" rx="8.5" ry="11.5" fill="#F5CCA3" stroke="#E0B084" stroke-width="1.2"/>
+
+            <!-- Round Child Head -->
+            <rect x="140" y="24" width="100" height="92" rx="45" fill="url(#skinG)" stroke="#E5B88E" stroke-width="1.4"/>
+
+            <!-- Neat Full Bangs -->
+            <path d="M136 66 C135 22, 245 22, 244 66 C241 50, 230 42, 222 51 C214 39, 198 37, 190 48 C182 37, 166 39, 158 51 C150 42, 139 50, 136 66 Z" fill="url(#hairG)"/>
+            <path d="M137 64 C135 76, 139 86, 144 90 C143 80, 143 72, 145 64 Z" fill="url(#hairG)"/>
+            <path d="M243 64 C245 76, 241 86, 236 90 C237 80, 237 72, 235 64 Z" fill="url(#hairG)"/>
+            <path d="M162 27 Q190 17 218 27" stroke="#7E5640" stroke-width="2.6" stroke-linecap="round" fill="none" opacity="0.5"/>
+
+            <!-- Sweat Drops (VSD) -->
+            <g id="kidSweat" opacity="0">
+              <path class="sweat-drop" d="M222 50 C222 50, 226 56, 226 59 C226 61.5, 224.2 63, 222 63 C219.8 63, 218 61.5, 218 59 C218 56, 222 50, 222 50 Z" fill="#0EA5E9"/>
+              <path class="sweat-drop" style="animation-delay:0.65s;" d="M231 58 C231 58, 234 62.5, 234 65 C234 66.8, 232.6 68, 231 68 C229.4 68, 228 66.8, 228 65 C228 62.5, 231 58, 231 58 Z" fill="#38BDF8"/>
+            </g>
+
+            <!-- Friendly Eyes, Nose, Cheeks, Lips -->
+            <path d="M161 59 Q170 55 178 59" stroke="#4D3224" stroke-width="2.1" stroke-linecap="round" fill="none"/>
+            <path d="M202 59 Q210 55 219 59" stroke="#4D3224" stroke-width="2.1" stroke-linecap="round" fill="none"/>
+            <circle cx="170" cy="72" r="5.3" fill="#1E293B"/><circle cx="172" cy="70" r="2" fill="#FFFFFF"/>
+            <circle cx="210" cy="72" r="5.3" fill="#1E293B"/><circle cx="212" cy="70" r="2" fill="#FFFFFF"/>
+            <path d="M188 82 Q190 85 192 82" stroke="#D29B76" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+            <ellipse cx="155" cy="84" rx="7.5" ry="4.2" fill="#FDA4AF" opacity="0.55"/>
+            <ellipse cx="225" cy="84" rx="7.5" ry="4.2" fill="#FDA4AF" opacity="0.55"/>
+            <path id="kidLips" d="M178 96 Q190 105 202 96" stroke="#EF4444" stroke-width="3.6" stroke-linecap="round" fill="none"/>
+
+            <!-- Arms & Fingertips -->
+            <path d="M100 156 L62 232 C58 240, 69 249, 78 242 L110 198 Z" fill="url(#skinG)" stroke="#E5B88E" stroke-width="1.4"/>
+            <path d="M280 156 L318 232 C322 240, 311 249, 302 242 L270 198 Z" fill="url(#skinG)" stroke="#E5B88E" stroke-width="1.4"/>
+            <circle id="handNailL" cx="68" cy="240" r="3.2" fill="#F5CCA3"/>
+            <circle id="handNailR" cx="312" cy="240" r="3.2" fill="#F5CCA3"/>
+
+            <!-- Torso -->
+            <path d="M98 158 C98 136, 134 128, 173 128 L207 128 C246 128, 282 136, 282 158 L290 414 L90 414 Z" fill="url(#skinG)" stroke="#E5B88E" stroke-width="1.5"/>
+
+            <!-- Pastel Sky-Blue Shirt -->
+            <g id="layerShirt" opacity="0.20">
+              <path d="M98 158 C98 136, 134 128, 170 128 Q190 148 210 128 C246 128, 282 136, 282 158 L308 206 L276 220 L284 414 L96 414 L104 220 L72 206 Z" fill="url(#shirtG)" stroke="#38BDF8" stroke-width="1.6"/>
+              <path d="M168 128 Q190 150 212 128" fill="none" stroke="#FFFFFF" stroke-width="3.6" stroke-linecap="round"/>
+            </g>
+
+            <!-- Thoracic X-Ray Anatomy -->
+            <g id="layerXray" opacity="0.80">
+              <rect x="112" y="144" width="156" height="232" rx="64" fill="#0F172A" opacity="0.05"/>
+
+              <!-- Trachea & Bronchi -->
+              <rect x="184" y="132" width="12" height="54" rx="5" fill="#E0F2FE" stroke="#7DD3FC" stroke-width="1.2"/>
+              <g stroke="#7DD3FC" stroke-width="1.1">
+                <line x1="185" y1="141" x2="195" y2="141"/><line x1="185" y1="149" x2="195" y2="149"/>
+                <line x1="185" y1="157" x2="195" y2="157"/><line x1="185" y1="165" x2="195" y2="165"/>
+                <line x1="185" y1="173" x2="195" y2="173"/>
+              </g>
+              <path d="M190 182 L158 204 M190 182 L222 204" stroke="#BAE6FD" stroke-width="7" stroke-linecap="round"/>
+
+              <!-- Right & Left Lungs -->
+              <g id="torsoLungs" style="transform-origin: 190px 242px;">
+                <path id="lungR" d="M180 176 C146 174, 120 206, 120 258 C120 290, 136 304, 174 298 C182 296, 184 274, 180 242 Z" fill="url(#lungNorm)" stroke="#F87171" stroke-width="1.5"/>
+                <path id="lungL" d="M200 176 C234 174, 260 206, 260 258 C260 290, 244 304, 212 298 C206 290, 216 268, 200 246 Z" fill="url(#lungNorm)" stroke="#F87171" stroke-width="1.5"/>
+                <g id="lungVessels" opacity="0.22" stroke="#B91C1C" stroke-width="2" stroke-linecap="round" fill="none">
+                  <path d="M168 214 L138 204 M166 236 L132 244 M166 260 L138 278"/>
+                  <path d="M212 214 L242 204 M214 236 L248 244 M214 260 L242 278"/>
+                </g>
+              </g>
+
+              <!-- Diaphragm & Liver -->
+              <path id="torsoDiaphragm" d="M118 306 Q190 288 262 306" stroke="#FCA5A5" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+              <g id="torsoLiver" style="transform-origin: 152px 324px;">
+                <path d="M122 308 C142 298, 190 304, 198 322 C184 342, 136 346, 122 332 Z" fill="#D97757" opacity="0.85"/>
+                <text id="liverLabel" x="152" y="328" font-size="9" font-weight="800" fill="#FFFFFF" text-anchor="middle">Hepar</text>
+              </g>
+
+              <!-- Mediastinal Heart -->
+              <g id="torsoHeart" style="transform-origin: 198px 238px;">
+                <path d="M198 204 C176 196, 164 214, 168 236 C172 258, 194 276, 208 282 C224 274, 236 252, 232 228 C228 206, 212 198, 198 204 Z" fill="url(#tHeartG)" stroke="#B91C1C" stroke-width="1.7"/>
+                <path d="M202 204 C202 184, 222 184, 222 202" stroke="#EF4444" stroke-width="6.5" fill="none" stroke-linecap="round"/>
+                <path d="M190 206 C188 188, 170 188, 166 200" stroke="#0284C7" stroke-width="5.5" fill="none" stroke-linecap="round"/>
+              </g>
+
+              <!-- Ribs & Sternum -->
+              <g id="torsoRibs" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" fill="none" opacity="0.65">
+                <path d="M130 178 Q190 168 250 178"/><path d="M124 200 Q190 190 256 200"/>
+                <path d="M120 222 Q190 212 260 222"/><path d="M120 244 Q190 234 260 244"/>
+                <path d="M124 266 Q190 256 256 266"/><path d="M130 288 Q190 278 250 288"/>
+                <line x1="190" y1="164" x2="190" y2="274" stroke-width="5" opacity="0.45"/>
+              </g>
+            </g>
+
+            <!-- Gliding Stethoscope Ring -->
+            <g id="stethoRing" class="stetho-ring" transform="translate(216, 204)">
+              <circle cx="0" cy="0" r="18" fill="rgba(2, 132, 199, 0.18)" stroke="#0284C7" stroke-width="2.5" stroke-dasharray="4 3"/>
+            </g>
+
+            <!-- 4 Auscultation Hotspots -->
+            <g class="spot-hit" onclick="selectSpot('ics2')"><circle cx="216" cy="204" r="11" fill="#0284C7" stroke="#FFFFFF" stroke-width="2.4"/><text x="216" y="208" font-size="10" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text></g>
+            <g class="spot-hit" onclick="selectSpot('ics4')"><circle cx="210" cy="242" r="11" fill="#EF4444" stroke="#FFFFFF" stroke-width="2.4"/><text x="210" y="246" font-size="10" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text></g>
+            <g class="spot-hit" onclick="selectSpot('apex')"><circle cx="234" cy="268" r="11" fill="#10B981" stroke="#FFFFFF" stroke-width="2.4"/><text x="234" y="272" font-size="10" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text></g>
+            <g class="spot-hit" onclick="selectSpot('lung')"><circle cx="146" cy="242" r="11" fill="#F59E0B" stroke="#FFFFFF" stroke-width="2.4"/><text x="146" y="246" font-size="10" font-weight="800" fill="#FFFFFF" text-anchor="middle">4</text></g>
+          </svg>
+        </div>
+
+        <!-- RIGHT: Rock-Steady Monitor + Loud Stethoscope Controls -->
+        <div>
+          <div class="monitor-box">
+            <div class="mon-head">
+              <span class="mon-label"><span class="mon-led" id="monLed"></span>Monitor ECG &amp; Stetoskop</span>
+              <span class="mon-badge" id="monMeta">Normal • Pulmonal ICS 2</span>
+            </div>
+
+            <div class="vitals-grid">
+              <div class="vital-cell">
+                <div class="vital-k">Nadi (HR)</div>
+                <div class="vital-v" style="color:#10B981;"><span id="vHR">78</span> <small style="font-size:0.7rem;">bpm</small></div>
+              </div>
+              <div class="vital-cell">
+                <div class="vital-k">Napas (RR)</div>
+                <div class="vital-v" style="color:#38BDF8;"><span id="vRR">22</span> <small style="font-size:0.7rem;">x/mnt</small></div>
+              </div>
+              <div class="vital-cell">
+                <div class="vital-k">Saturasi</div>
+                <div class="vital-v" style="color:#FBBF24;"><span id="vSpO2">99</span> <small style="font-size:0.7rem;">%</small></div>
+              </div>
+            </div>
+
+            <canvas id="monCanvas" width="460" height="124"></canvas>
+
+            <div class="mon-foot">
+              <span><i class="dot" style="background:#10B981;"></i>Hijau: Gelombang Listrik ECG</span>
+              <span><i class="dot" style="background:#FBBF24;"></i>Kuning: Gelombang Bunyi Stetoskop</span>
+            </div>
+
+            <div class="stetho-controls">
+              <button type="button" class="btn-stetho" id="btnStetho" onclick="toggleStetho()">
+                <svg class="ico" viewBox="0 0 24 24"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg>
+                <span id="lblStetho">Mulai Stetoskop</span>
+              </button>
+              <div class="vol-pill">
+                <span>Vol</span>
+                <input type="range" id="volRange" min="0" max="150" value="120" oninput="setVol(this.value)" aria-label="Volume Stetoskop">
+                <span id="lblVol">120%</span>
+              </div>
+            </div>
+          </div>
+
+          <strong style="font-size:0.81rem; display:block; margin-bottom:7px; color:var(--text-sub);">Pilih 4 Titik Stetoskop:</strong>
+          <div class="spot-grid">
+            <button type="button" class="spot-btn active" id="sb-ics2" onclick="selectSpot('ics2')">1. Pulmonal (ICS 2 Kiri)</button>
+            <button type="button" class="spot-btn" id="sb-ics4" onclick="selectSpot('ics4')">2. VSD / Trikuspid (ICS 4)</button>
+            <button type="button" class="spot-btn" id="sb-apex" onclick="selectSpot('apex')">3. Apeks Jantung (ICS 5)</button>
+            <button type="button" class="spot-btn" id="sb-lung" onclick="selectSpot('lung')">4. Lapang Paru Kanan</button>
+          </div>
+
+          <div class="callout" id="stethoNoteBox" style="margin-bottom:0;"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== BAGIAN 2: SIMULATOR 4 KATUP & PARU 60FPS ==================== -->
+  <section id="t2" class="panel">
+    <div class="card">
+      <div class="tut-strip">
+        <div class="tut-items">
+          <span class="tut-tag">Panduan Singkat Cara Pakai</span>
+          <span><i class="tut-dot">1</i>Pilih kondisi jantung</span>
+          <span><i class="tut-dot">2</i>Gunakan Gerak Lambat 0.5x untuk amati 4 katup</span>
+          <span><i class="tut-dot">3</i>Coba tombol Penutupan Okluder</span>
+        </div>
+        <button type="button" class="btn-read" id="voBtn-t2" onclick="speakSection('t2')">
+          <svg class="ico" viewBox="0 0 24 24"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+          <span>Bacakan Materi</span>
+        </button>
+      </div>
+
+      <div class="sim-toolbar">
+        <div class="pill-row" style="margin-bottom:0;">
+          <button type="button" class="pill on-emerald" id="c2-normal" onclick="setCondition('normal')">Normal (78 bpm)</button>
+          <button type="button" class="pill" id="c2-asd" onclick="setCondition('asd')">ASD (102 bpm)</button>
+          <button type="button" class="pill" id="c2-vsd" onclick="setCondition('vsd')">VSD (124 bpm)</button>
+          <button type="button" class="pill" id="c2-eisen" onclick="setCondition('eisen')">Eisenmenger (116 bpm)</button>
+        </div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap;">
+          <div class="persp-switch">
+            <button type="button" class="persp-btn active" id="spd1x" onclick="setSpeed(1)">Normal (1x)</button>
+            <button type="button" class="persp-btn" id="spd05x" onclick="setSpeed(0.5)">Gerak Lambat (0.5x)</button>
+          </div>
+          <button type="button" class="tool-btn" id="btnPauseSim" onclick="togglePauseSim()">Jeda</button>
+        </div>
+      </div>
+
+      <div class="split-sim">
+        <div class="stage">
+          <canvas id="simCanvas" width="760" height="500"></canvas>
+          <div class="legend-bar">
+            <span><i class="dot" style="background:#0284C7;"></i>Darah Biru (Ke Paru)</span>
+            <span><i class="dot" style="background:#EF4444;"></i>Darah Merah (Kaya O₂)</span>
+            <span><i class="dot" style="background:#7C3AED;"></i>Aliran Pirau / Campuran</span>
+          </div>
+          <div class="occ-row" id="occRow">
+            <button type="button" class="btn-occ" id="btnOcc" onclick="toggleOccluder()">
+              <svg class="ico" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              <span id="lblOcc">Simulasikan Penutupan Lubang (Regresi / Okluder ASO)</span>
+            </button>
+          </div>
+        </div>
+
+        <div>
+          <div class="callout" id="simSummaryBox"></div>
+          <strong style="font-size:0.81rem; color:var(--text-sub); display:block;">Klik Katup atau Bagian Jantung:</strong>
+          <div class="chip-row">
+            <button type="button" class="a-chip active" id="ac-tri" onclick="selectAnat('tri')">Katup Trikuspid</button>
+            <button type="button" class="a-chip" id="ac-mit" onclick="selectAnat('mit')">Katup Mitral</button>
+            <button type="button" class="a-chip" id="ac-pul" onclick="selectAnat('pul')">Katup Pulmonal</button>
+            <button type="button" class="a-chip" id="ac-aor" onclick="selectAnat('aor')">Katup Aorta</button>
+            <button type="button" class="a-chip" id="ac-asd" onclick="selectAnat('asd')">Sekat Atas (ASD)</button>
+            <button type="button" class="a-chip" id="ac-vsd" onclick="selectAnat('vsd')">Sekat Bawah (VSD)</button>
+            <button type="button" class="a-chip" id="ac-lung" onclick="selectAnat('lung')">Paru-Paru</button>
+          </div>
+          <div class="callout amber" id="anatDetailBox" style="margin-bottom:0;"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== BAGIAN 3: ALUR PATOFISIOLOGI 5 TAHAP ==================== -->
+  <section id="t3" class="panel">
+    <div class="card">
+      <div class="tut-strip">
+        <div class="tut-items">
+          <span class="tut-tag">Panduan Singkat Cara Pakai</span>
+          <span><i class="tut-dot">1</i>Pilih ASD atau VSD</span>
+          <span><i class="tut-dot">2</i>Pilih Fase Awal atau Komplikasi Lanjut</span>
+          <span><i class="tut-dot">3</i>Klik Tahap 1 sampai 5</span>
+        </div>
+        <button type="button" class="btn-read" id="voBtn-t3" onclick="speakSection('t3')">
+          <svg class="ico" viewBox="0 0 24 24"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+          <span>Bacakan Materi</span>
+        </button>
+      </div>
+
+      <div class="sim-toolbar">
+        <div class="pill-row" style="margin-bottom:0;">
+          <button type="button" class="pill on-sky" id="pt-asd" onclick="setPathoType('asd')">Alur Patofisiologi ASD</button>
+          <button type="button" class="pill" id="pt-vsd" onclick="setPathoType('vsd')">Alur Patofisiologi VSD</button>
+        </div>
+        <div class="pill-row" style="margin-bottom:0;">
+          <button type="button" class="pill on-emerald" id="pc-early" onclick="setPathoCourse('early')">Fase Pirau Kiri-ke-Kanan (Asianotik)</button>
+          <button type="button" class="pill" id="pc-late" onclick="setPathoCourse('late')">Komplikasi Lanjut (Eisenmenger)</button>
+        </div>
+      </div>
+
+      <div class="flow-row" id="flowRow"></div>
+
+      <div class="split">
+        <div class="callout sky" id="pathoBox" style="margin-bottom:0;">
+          <div style="font-size:0.73rem; font-weight:800; text-transform:uppercase; color:var(--sky);" id="pathoTag">Tahap 1 / 5</div>
+          <h3 style="font-size:1.02rem; margin:3px 0 6px;" id="pathoTitle"></h3>
+          <p id="pathoBody" style="margin-bottom:10px;"></p>
+          <div style="display:flex; gap:8px;">
+            <button type="button" class="tool-btn" onclick="stepPatho(-1)">&larr; Tahap Sebelumnya</button>
+            <button type="button" class="tool-btn on-emerald" onclick="stepPatho(1)">Tahap Berikutnya &rarr;</button>
+          </div>
+        </div>
+
+        <div class="hemo-card">
+          <div class="h-row">
+            <div class="h-head"><span>Aliran ke Paru (Qp:Qs)</span><span id="hmV1">1,4 : 1</span></div>
+            <div class="h-track"><div class="h-fill" id="hmB1" style="width:42%; background:var(--sky);"></div></div>
+          </div>
+          <div class="h-row">
+            <div class="h-head"><span>Beban Kerja Jantung</span><span id="hmV2">Ringan</span></div>
+            <div class="h-track"><div class="h-fill" id="hmB2" style="width:38%; background:var(--amber);"></div></div>
+          </div>
+          <div class="h-row">
+            <div class="h-head"><span>Oksigen ke Tubuh (SpO₂)</span><span id="hmV3">98%</span></div>
+            <div class="h-track"><div class="h-fill" id="hmB3" style="width:98%; background:var(--emerald);"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== BAGIAN 4: TANDA GEJALA & RADAR GAGAL JANTUNG ==================== -->
+  <section id="t4" class="panel">
+    <div class="card">
+      <div class="tut-strip">
+        <div class="tut-items">
+          <span class="tut-tag">Panduan Singkat Cara Pakai</span>
+          <span><i class="tut-dot">1</i>Pilih usia anak &amp; simulasi aktivitas</span>
+          <span><i class="tut-dot">2</i>Pilih Kelas Gejala Ross I–IV</span>
+          <span><i class="tut-dot">3</i>Klik kartu tanda bahaya untuk gerakkan jarum radar</span>
+        </div>
+        <button type="button" class="btn-read" id="voBtn-t4" onclick="speakSection('t4')">
+          <svg class="ico" viewBox="0 0 24 24"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+          <span>Bacakan Materi</span>
+        </button>
+      </div>
+
+      <!-- A. Symptoms by Age + Daily Activity Simulator -->
+      <div class="sim-toolbar">
+        <strong style="font-size:1rem;">A. Tanda &amp; Gejala Berdasarkan Usia Anak</strong>
+        <div class="pill-row" style="margin-bottom:0;">
+          <button type="button" class="pill on-sky" id="age-infant" onclick="setAge('infant')">Bayi (0–12 Bulan)</button>
+          <button type="button" class="pill" id="age-child" onclick="setAge('child')">Anak (1–12 Tahun)</button>
+        </div>
+      </div>
+
+      <div class="sym-grid" id="symGrid"></div>
+
+      <div class="act-panel">
+        <div id="actSvg" style="display:flex; justify-content:center;"></div>
+        <div>
+          <div style="font-size:0.8rem; font-weight:800; color:#0369A1; margin-bottom:6px;">Simulator Aktivitas Harian Anak:</div>
+          <div class="pill-row" style="margin-bottom:10px;">
+            <button type="button" class="pill on-emerald" id="act-rest" onclick="setAct('rest')">Istirahat / Tidur</button>
+            <button type="button" class="pill" id="act-feed" onclick="setAct('feed')">Menyusu / Makan</button>
+            <button type="button" class="pill" id="act-play" onclick="setAct('play')">Bermain Aktif</button>
+          </div>
+          <div class="h-row">
+            <div class="h-head"><span>Baterai Energi Anak</span><span id="actVE">92%</span></div>
+            <div class="h-track"><div class="h-fill" id="actBE" style="width:92%; background:var(--emerald);"></div></div>
+          </div>
+          <div class="h-row">
+            <div class="h-head"><span>Laju Napas &amp; Beban Jantung</span><span id="actVR">Tenang</span></div>
+            <div class="h-track"><div class="h-fill" id="actBR" style="width:28%; background:var(--sky);"></div></div>
+          </div>
+          <p id="actTip" style="font-size:0.84rem; margin-top:8px; font-weight:600; color:var(--text-main);"></p>
+        </div>
+      </div>
+
+      <!-- B. Modified Ross / NYHA Class + Interactive Radar -->
+      <div style="padding-top:16px; border-top:1.5px solid var(--border-soft);">
+        <strong style="font-size:0.98rem; display:block; margin-bottom:8px;">B. Derajat Gejala Gagal Jantung Anak (Modified Ross / NYHA):</strong>
+        <div class="ross-grid" id="rossGrid"></div>
+        <div class="callout amber" id="rossBox" style="margin-bottom:16px;"></div>
+
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:10px;">
+          <strong style="font-size:0.98rem;">C. Radar Deteksi Dini Gagal Jantung (Klik Kartu Tanda yang Tampak):</strong>
+          <button type="button" class="tool-btn" onclick="resetRadar()">Atur Ulang Radar</button>
+        </div>
+
+        <div class="split">
+          <!-- LEFT: Semicircular 3-Zone Gauge + Interactive Child Status Avatar -->
+          <div class="radar-stage">
+            <svg width="260" height="142" viewBox="0 0 260 142" style="max-width:100%; height:auto;">
+              <path d="M 28 124 A 102 102 0 0 1 79 36" fill="none" stroke="#10B981" stroke-width="20" stroke-linecap="round"/>
+              <path d="M 85 33 A 102 102 0 0 1 175 33" fill="none" stroke="#F59E0B" stroke-width="20"/>
+              <path d="M 181 36 A 102 102 0 0 1 232 124" fill="none" stroke="#EF4444" stroke-width="20" stroke-linecap="round"/>
+              <text x="44" y="84" font-size="9.5" font-weight="800" fill="#059669" text-anchor="middle">HIJAU</text>
+              <text x="130" y="18" font-size="9.5" font-weight="800" fill="#B45309" text-anchor="middle">KUNING</text>
+              <text x="216" y="84" font-size="9.5" font-weight="800" fill="#E11D48" text-anchor="middle">MERAH</text>
+              <g id="radarNeedle" class="radar-needle" style="transform: rotate(-64deg);">
+                <polygon points="130,36 124,124 136,124" fill="#1E293B"/>
+                <circle cx="130" cy="124" r="10" fill="#1E293B" stroke="#FFFFFF" stroke-width="3"/>
+              </g>
+            </svg>
+
+            <!-- Live Pediatric Status Avatar -->
+            <svg width="240" height="210" viewBox="0 0 240 210" style="max-width:100%; height:auto; display:block; margin:4px auto 0;">
+              <path d="M78 52 C76 18, 98 8, 120 8 C142 8, 164 18, 162 52 Z" fill="#4D3224"/>
+              <rect x="86" y="18" width="68" height="62" rx="30" fill="#FFE6D0" stroke="#E0B084" stroke-width="1.3"/>
+              <path d="M84 44 C85 18, 155 18, 156 44 C146 32, 132 34, 120 38 C108 34, 94 32, 84 44 Z" fill="#4D3224"/>
+              <!-- Swollen Eyelids -->
+              <ellipse id="avLidL" cx="106" cy="48" rx="9" ry="5" fill="#FCA5A5" opacity="0"/>
+              <ellipse id="avLidR" cx="134" cy="48" rx="9" ry="5" fill="#FCA5A5" opacity="0"/>
+              <circle cx="106" cy="48" r="3.8" fill="#1E293B"/><circle cx="134" cy="48" r="3.8" fill="#1E293B"/>
+              <!-- Sweat Drop -->
+              <g id="avSweat" opacity="0">
+                <path class="sweat-drop" d="M144 34 C144 34, 148 40, 148 42.5 C148 44.5, 146.2 46, 144 46 C141.8 46, 140 44.5, 140 42.5 C140 40, 144 34, 144 34 Z" fill="#0EA5E9"/>
+              </g>
+              <!-- Lips -->
+              <path id="avLips" d="M111 65 Q120 71 129 65" stroke="#EF4444" stroke-width="3.2" stroke-linecap="round" fill="none"/>
+              <!-- Body & Retraction -->
+              <rect x="78" y="84" width="84" height="84" rx="26" fill="#BAE6FD" stroke="#38BDF8" stroke-width="1.5"/>
+              <g id="avRetract" opacity="0" stroke="#EF4444" stroke-width="2.6" stroke-linecap="round" fill="none">
+                <path d="M96 112 Q120 120 144 112"/><path d="M96 126 Q120 134 144 126"/>
+              </g>
+              <ellipse id="avHepar" cx="102" cy="146" rx="16" ry="10" fill="#EF4444" opacity="0"/>
+              <circle id="avHandL" cx="68" cy="134" r="9" fill="#FFE6D0" stroke="#E0B084" stroke-width="1.2"/>
+              <circle id="avHandR" cx="172" cy="134" r="9" fill="#FFE6D0" stroke="#E0B084" stroke-width="1.2"/>
+              <!-- Milk Bottle & Weight Scale Badges -->
+              <g id="avBottle" opacity="0" transform="translate(182, 54)">
+                <rect x="4" y="14" width="22" height="36" rx="6" fill="#FFFFFF" stroke="#0284C7" stroke-width="2"/>
+                <rect x="6" y="32" width="18" height="16" rx="3" fill="#BAE6FD"/>
+                <rect x="9" y="6" width="12" height="8" rx="3" fill="#F59E0B"/>
+              </g>
+              <g id="avScale" opacity="0" transform="translate(18, 56)">
+                <rect x="2" y="12" width="32" height="28" rx="7" fill="#FFFBEB" stroke="#F59E0B" stroke-width="2"/>
+                <path d="M18 18 V32 M18 32 L13 27 M18 32 L23 27" stroke="#EF4444" stroke-width="2.5" stroke-linecap="round"/>
+              </g>
+            </svg>
+          </div>
+
+          <!-- RIGHT: 6 Visual Sign Cards + Semi-Fowler Action Card -->
+          <div>
+            <div class="check-grid" id="radarCards"></div>
+
+            <div class="triage-card" id="triageCard">
+              <div>
+                <div style="font-size:0.73rem; font-weight:800; text-transform:uppercase; letter-spacing:0.04em;" id="trTag">ZONA HIJAU • KONDISI STABIL</div>
+                <h3 style="font-size:1rem; margin:3px 0 5px;" id="trTitle"></h3>
+                <p style="font-size:0.84rem;" id="trDesc"></p>
+              </div>
+              <svg width="124" height="86" viewBox="0 0 124 86" style="background:#FFFFFF; border-radius:12px; border:1px solid var(--border-soft); justify-self:center;">
+                <rect x="8" y="64" width="108" height="10" rx="4" fill="#E2E8F0"/>
+                <path d="M14 64 L54 34 L54 64 Z" fill="#BAE6FD"/>
+                <circle cx="34" cy="30" r="10" fill="#FFE6D0" stroke="#E0B084" stroke-width="1.2"/>
+                <path d="M40 38 L78 58 L104 58" stroke="#0284C7" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                <text x="62" y="16" font-size="8.5" font-weight="800" fill="#0369A1" text-anchor="middle">Posisi Semi-Fowler</text>
+                <text x="92" y="48" font-size="8.5" font-weight="800" fill="#059669" text-anchor="middle">30°–45°</text>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== BAGIAN 5: KUIS STUDI KASUS, TIM & PUSTAKA ==================== -->
+  <section id="t5" class="panel">
+    <div class="card">
+      <div class="tut-strip">
+        <div class="tut-items">
+          <span class="tut-tag">Panduan Singkat Cara Pakai</span>
+          <span><i class="tut-dot">1</i>Baca 4 studi kasus klinis</span>
+          <span><i class="tut-dot">2</i>Pilih jawaban yang paling tepat</span>
+          <span><i class="tut-dot">3</i>Lihat penjelasan &amp; kumpulkan 4 bintang</span>
+        </div>
+        <button type="button" class="btn-read" id="voBtn-t5" onclick="speakSection('t5')">
+          <svg class="ico" viewBox="0 0 24 24"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+          <span>Bacakan Materi</span>
+        </button>
+      </div>
+
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:12px;">
+        <strong style="font-size:1.04rem;">Uji Pemahaman: 4 Studi Kasus Singkat</strong>
+        <div style="display:flex; align-items:center; gap:10px;">
+          <strong style="color:#B45309; font-size:0.95rem;" id="qScore">Skor: 0 / 4 ★</strong>
+          <button type="button" class="tool-btn on-emerald" onclick="resetQuiz()">Ulangi Kuis</button>
+        </div>
+      </div>
+
+      <div id="quizWrap"></div>
+
+      <!-- Academic Team Card -->
+      <div class="team-box">
+        <div style="font-size:0.74rem; font-weight:800; text-transform:uppercase; letter-spacing:0.05em; color:#0369A1;">
+          Program Studi S1 Keperawatan — STIKes Fatmawati Jakarta
+        </div>
+        <h3 style="font-size:1.05rem; margin-top:2px;">Tim Penyusun Media Edukasi</h3>
+        <div class="team-grid">
+          <div class="member-card">
+            <div class="member-badge" style="background:#0284C7;">BF</div>
+            <div>
+              <div style="font-weight:800; font-size:0.9rem;">Bagas Fahrel</div>
+              <div style="font-size:0.78rem; color:var(--text-sub); font-weight:700;">NIM: 2403014</div>
+            </div>
+          </div>
+          <div class="member-card">
+            <div class="member-badge" style="background:#10B981;">FA</div>
+            <div>
+              <div style="font-weight:800; font-size:0.9rem;">Fahmi Ardhika</div>
+              <div style="font-size:0.78rem; color:var(--text-sub); font-weight:700;">NIM: 2403024</div>
+            </div>
+          </div>
+          <div class="member-card">
+            <div class="member-badge" style="background:#F59E0B;">NZ</div>
+            <div>
+              <div style="font-weight:800; font-size:0.9rem;">Noval Zaki</div>
+              <div style="font-size:0.78rem; color:var(--text-sub); font-weight:700;">NIM: 2403056</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== DAFTAR PUSTAKA (6 REFERENSI) ==================== -->
+  <aside class="biblio-box" aria-label="Daftar Pustaka">
+    <div class="biblio-head" onclick="toggleBiblio()">
+      <span>Daftar Pustaka &amp; Sumber Rujukan Klinis (6 Referensi)</span>
+      <span id="bibToggle" style="color:var(--sky);">Sembunyikan</span>
+    </div>
+    <ol class="biblio-list" id="bibList">
+      <li>Akil, M. (2026). Ventrikel Septum Defek (VSD) &amp; Eisenmenger Syndrome. <em>Vitalitas Medis: Jurnal Kesehatan dan Kedokteran</em>, 3(2), 173–181.</li>
+      <li>Amadea, S., Dewiyanti, L., &amp; Herwanto. (2025). Regresi Spontan Diameter Atrial Septal Defect pada Bayi. <em>PREPOTIF: Jurnal Kesehatan Masyarakat</em>, 9(3), 8182–8188.</li>
+      <li>Bartoszewska, E., et al. (2025). Atrial Septal Defects: From Embryology to Pediatric Pulmonary Hypertension. <em>Journal of Clinical Medicine</em>, 14(21), 7698.</li>
+      <li>Defina, S., Tobing, T. C. L., Raja, S. N. L., &amp; Irina, S. (2026). Karakteristik Pasien Anak dengan Penyakit Jantung Bawaan yang Dilakukan Penutupan Defek Secara Transkateter di RS Adam Malik Medan. <em>Jurnal Ilmiah Pannmed</em>, 21(1), 347–351.</li>
+      <li>Hasanah, H. (2025). <em>Asuhan Keperawatan pada Anak dengan Penyakit Jantung Bawaan Tipe Ventricular Septal Defect (VSD) + Stenosis Pulmonal di IRNA Kebidanan dan Anak RSUP Dr. M. Djamil Padang</em> [Karya Tulis Ilmiah]. Kemenkes Poltekkes RI Padang.</li>
+      <li>James, D., &amp; Banyal, K. (2022). Atrial Septal Defect and its Management Approach: A Case Study. <em>International Journal of Research Publication and Reviews (IJRPR)</em>, 3(12), 106–107.</li>
+    </ol>
+  </aside>
+</main>
+
+<script>
+/* ==================== STATE & CLINICAL VITALS ==================== */
+const S = {
+  persp: 'family',
+  audioOn: true,
+  vol: 1.20,
+  voRate: 0.90,
+  speakingTab: null,
+  speechQueue: [],
+  largeText: false,
+  tab: 't1',
+  cond: 'normal', // normal | asd | vsd | eisen
+  closed: false,
+  occAnim: 0,
+  spot: 'ics2',   // ics2 | ics4 | apex | lung
+  stethoOn: false,
+  simSpeed: 1,
+  simPaused: false,
+  anat: 'tri',
+  pType: 'asd',
+  pCourse: 'early',
+  pStep: 0,
+  age: 'infant',
+  act: 'rest',
+  ross: 1,
+  radarChecks: new Set(),
+  qAns: {}
+};
+
+const VITALS = {
+  normal: { hr: 78,  rr: 22, spo2: 99, label: 'Normal' },
+  asd:    { hr: 102, rr: 28, spo2: 97, label: 'ASD' },
+  vsd:    { hr: 124, rr: 44, spo2: 95, label: 'VSD' },
+  eisen:  { hr: 116, rr: 36, spo2: 78, label: 'Eisenmenger' }
+};
+
+const SPOT_LABELS = {
+  ics2: 'Pulmonal ICS 2',
+  ics4: 'VSD / Trikuspid ICS 4',
+  apex: 'Apeks ICS 5',
+  lung: 'Lapang Paru Kanan'
+};
+
+/* ==================== RELAXED FEMALE INDONESIAN VOICE-OVER ENGINE ==================== */
+let allVoices = [];
+function populateFemaleVoices() {
+  if (!('speechSynthesis' in window)) return;
+  const raw = window.speechSynthesis.getVoices();
+  if (!raw.length) return;
+  allVoices = raw;
+
+  const idList = raw.filter(v => (v.lang || '').toLowerCase().startsWith('id'));
+  const pool = idList.length ? idList : raw.slice(0, 10);
+
+  const rankFemaleVoice = (v) => {
+    const n = (v.name || '').toLowerCase();
+    let score = 0;
+    if ((v.lang || '').toLowerCase().startsWith('id')) score += 60;
+    if (n.includes('gadis')) score += 50;
+    if (n.includes('google bahasa indonesia')) score += 45;
+    if (n.includes('damayanti')) score += 42;
+    if (n.includes('female') || n.includes('perempuan') || n.includes('woman')) score += 30;
+    if (n.includes('natural') || n.includes('neural') || n.includes('online')) score += 25;
+    // Penalize stiff male voices when female voices are available
+    if (n.includes('andika') || n.includes('ardi') || n.includes('male')) score -= 40;
+    return score;
+  };
+
+  pool.sort((a, b) => rankFemaleVoice(b) - rankFemaleVoice(a));
+  const sel = document.getElementById('voSelect');
+  sel.innerHTML = pool.map(v => `<option value="${v.name}">${v.name}</option>`).join('');
+}
+
+if ('speechSynthesis' in window) {
+  populateFemaleVoices();
+  window.speechSynthesis.onvoiceschanged = populateFemaleVoices;
+}
+
+function toggleVoSpeed() {
+  S.voRate = S.voRate === 0.90 ? 1.0 : 0.90;
+  document.getElementById('btnVoSpeed').textContent = S.voRate === 0.90 ? 'Santai 0.90x' : 'Normal 1.0x';
+}
+
+function normalizeIndonesianSpeech(txt) {
+  return txt
+    .replace(/SpO₂|SpO2/g, 'saturasi oksigen')
+    .replace(/mmHg/g, 'milimeter air raksa')
+    .replace(/Qp:Qs/g, 'rasio aliran paru dibanding tubuh')
+    .replace(/mPAP/g, 'tekanan rata-rata arteri paru')
+    .replace(/PVR/g, 'tahanan pembuluh darah paru')
+    .replace(/\bASD\b/g, 'A S D')
+    .replace(/\bVSD\b/g, 'V S D')
+    .replace(/\bIGD\b/g, 'I G D')
+    .replace(/bpm/gi, 'detak per menit')
+    .replace(/x\/mnt/gi, 'kali per menit')
+    .replace(/&rarr;|→/g, ', menuju ')
+    .replace(/[()]/g, ', ');
+}
+
+function stopVoiceOver() {
+  S.speechQueue = [];
+  if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+  S.speakingTab = null;
+  document.querySelectorAll('.btn-read').forEach(b => {
+    b.classList.remove('speaking');
+    b.querySelector('span').textContent = 'Bacakan Materi';
+  });
+}
+
+function speakNextChunk(tabId) {
+  if (!S.speechQueue.length || S.speakingTab !== tabId) {
+    stopVoiceOver();
+    return;
+  }
+  const chunk = S.speechQueue.shift();
+  const u = new SpeechSynthesisUtterance(chunk);
+  u.lang = 'id-ID';
+  u.rate = S.voRate;
+  u.pitch = 1.08; // Slightly warmer, gentler feminine tone
+
+  const chosenName = document.getElementById('voSelect').value;
+  const chosenVoice = allVoices.find(v => v.name === chosenName);
+  if (chosenVoice) u.voice = chosenVoice;
+
+  u.onend = () => {
+    if (S.speechQueue.length && S.speakingTab === tabId) {
+      setTimeout(() => speakNextChunk(tabId), 240); // Gentle natural breath pause between sentences
+    } else {
+      stopVoiceOver();
+    }
+  };
+  u.onerror = stopVoiceOver;
+  window.speechSynthesis.speak(u);
+}
+
+function speakSection(tabId) {
+  if (!('speechSynthesis' in window)) return;
+  if (S.speakingTab === tabId) { stopVoiceOver(); return; }
+  stopVoiceOver();
+
+  let raw = '';
+  if (tabId === 't1') raw = document.getElementById('stethoNoteBox').innerText;
+  else if (tabId === 't2') raw = document.getElementById('simSummaryBox').innerText + '. ' + document.getElementById('anatDetailBox').innerText;
+  else if (tabId === 't3') raw = document.getElementById('pathoTitle').innerText + '. ' + document.getElementById('pathoBody').innerText;
+  else if (tabId === 't4') raw = document.getElementById('rossBox').innerText + '. ' + document.getElementById('trTitle').innerText + '. ' + document.getElementById('trDesc').innerText;
+  else if (tabId === 't5') raw = 'Mari uji pemahaman kita melalui empat studi kasus singkat mengenai jantung sehat, A S D, V S D, dan deteksi dini gagal jantung pada anak.';
+
+  const cleaned = normalizeIndonesianSpeech(raw);
+  // Split into natural sentence chunks for relaxed cadence
+  S.speechQueue = cleaned.split(/(?<=[.!?])\s+/).map(s => s.trim()).filter(Boolean);
+  if (!S.speechQueue.length) return;
+
+  S.speakingTab = tabId;
+  const btn = document.getElementById('voBtn-' + tabId);
+  if (btn) {
+    btn.classList.add('speaking');
+    btn.querySelector('span').textContent = 'Hentikan Suara';
+  }
+  speakNextChunk(tabId);
+}
+
+/* ==================== LOUD, CLEAR WEB AUDIO STETHOSCOPE & UI CHIMES ==================== */
+let actx = null;
+let masterComp = null;
+let masterGain = null;
+
+function unlockAudio() {
+  try {
+    if (!actx) {
+      const AC = window.AudioContext || window.webkitAudioContext;
+      if (AC) {
+        actx = new AC();
+        masterComp = actx.createDynamicsCompressor();
+        masterComp.threshold.value = -16;
+        masterComp.knee.value = 18;
+        masterComp.ratio.value = 6;
+        masterComp.attack.value = 0.005;
+        masterComp.release.value = 0.12;
+        masterGain = actx.createGain();
+        masterGain.gain.value = S.vol;
+        masterComp.connect(masterGain);
+        masterGain.connect(actx.destination);
+      }
+    }
+    if (actx && actx.state === 'suspended') actx.resume();
+    if (masterGain) masterGain.gain.value = S.vol;
+  } catch (e) {}
+}
+
+function playChime(freq = 523.25, dur = 0.13) {
+  if (!S.audioOn || S.vol <= 0) return;
+  try {
+    unlockAudio(); if (!actx) return;
+    const now = actx.currentTime;
+    const o = actx.createOscillator(), g = actx.createGain();
+    o.type = 'sine'; o.frequency.setValueAtTime(freq, now);
+    g.gain.setValueAtTime(0.001, now);
+    g.gain.linearRampToValueAtTime(0.08, now + 0.01);
+    g.gain.exponentialRampToValueAtTime(0.0008, now + dur);
+    o.connect(g); g.connect(masterComp);
+    o.start(now); o.stop(now + dur + 0.01);
+  } catch (e) {}
+}
+
+function triggerS1(eff, spot) {
+  if (!S.stethoOn || !S.audioOn || S.vol <= 0 || spot === 'lung') return;
+  try {
+    unlockAudio(); if (!actx) return;
+    const now = actx.currentTime;
+    const sub = actx.createOscillator(), mid = actx.createOscillator(), g = actx.createGain();
+    sub.type = 'sine'; mid.type = 'triangle';
+    sub.frequency.setValueAtTime(64, now); sub.frequency.exponentialRampToValueAtTime(42, now + 0.11);
+    mid.frequency.setValueAtTime(145, now); mid.frequency.exponentialRampToValueAtTime(88, now + 0.09);
+    g.gain.setValueAtTime(0.75, now); g.gain.exponentialRampToValueAtTime(0.001, now + 0.12);
+    sub.connect(g); mid.connect(g); g.connect(masterComp);
+    sub.start(now); mid.start(now); sub.stop(now + 0.12); mid.stop(now + 0.12);
+  } catch (e) {}
+}
+
+function triggerMurmur(eff, spot, beatDur) {
+  if (!S.stethoOn || !S.audioOn || S.vol <= 0 || spot === 'lung') return;
+  const isAsd = eff === 'asd' && spot === 'ics2';
+  const isVsd = eff === 'vsd' && (spot === 'ics4' || spot === 'apex');
+  if (!isAsd && !isVsd) return;
+  try {
+    unlockAudio(); if (!actx) return;
+    const now = actx.currentTime;
+    const dur = Math.max(0.14, beatDur * 0.23);
+    const len = Math.floor(actx.sampleRate * dur);
+    const buf = actx.createBuffer(1, len, actx.sampleRate);
+    const d = buf.getChannelData(0);
+    for (let i = 0; i < len; i++) d[i] = Math.random() * 2 - 1;
+    const src = actx.createBufferSource(); src.buffer = buf;
+    const bp = actx.createBiquadFilter();
+    bp.type = 'bandpass'; bp.frequency.value = isVsd ? 520 : 360; bp.Q.value = 1.3;
+    const g = actx.createGain();
+    const peak = isVsd ? 0.42 : 0.24;
+    g.gain.setValueAtTime(0.001, now);
+    g.gain.linearRampToValueAtTime(peak, now + dur * (isVsd ? 0.12 : 0.5));
+    g.gain.exponentialRampToValueAtTime(0.001, now + dur);
+    src.connect(bp); bp.connect(g); g.connect(masterComp);
+    src.start(now);
+  } catch (e) {}
+}
+
+function triggerS2(eff, spot, isSplit2 = false) {
+  if (!S.stethoOn || !S.audioOn || S.vol <= 0 || spot === 'lung') return;
+  try {
+    unlockAudio(); if (!actx) return;
+    const now = actx.currentTime;
+    const loud = eff === 'eisen' && !isSplit2;
+    const sub = actx.createOscillator(), mid = actx.createOscillator(), g = actx.createGain();
+    sub.type = 'sine'; mid.type = 'triangle';
+    sub.frequency.setValueAtTime(loud ? 124 : (isSplit2 ? 86 : 98), now);
+    sub.frequency.exponentialRampToValueAtTime(54, now + 0.085);
+    mid.frequency.setValueAtTime(loud ? 225 : 165, now);
+    mid.frequency.exponentialRampToValueAtTime(104, now + 0.075);
+    g.gain.setValueAtTime(loud ? 0.88 : 0.58, now);
+    g.gain.exponentialRampToValueAtTime(0.001, now + 0.095);
+    sub.connect(g); mid.connect(g); g.connect(masterComp);
+    sub.start(now); mid.start(now); sub.stop(now + 0.095); mid.stop(now + 0.095);
+  } catch (e) {}
+}
+
+function triggerBreath(eff) {
+  if (!S.stethoOn || !S.audioOn || S.vol <= 0 || S.spot !== 'lung') return;
+  try {
+    unlockAudio(); if (!actx) return;
+    const now = actx.currentTime, dur = 0.82;
+    const len = Math.floor(actx.sampleRate * dur);
+    const buf = actx.createBuffer(1, len, actx.sampleRate);
+    const d = buf.getChannelData(0);
+    for (let i = 0; i < len; i++) d[i] = (Math.random() * 2 - 1) * 0.6;
+    const src = actx.createBufferSource(); src.buffer = buf;
+    const bp = actx.createBiquadFilter(); bp.type = 'bandpass'; bp.frequency.value = 320; bp.Q.value = 1.0;
+    const g = actx.createGain();
+    g.gain.setValueAtTime(0.001, now);
+    g.gain.linearRampToValueAtTime(0.36, now + 0.32);
+    g.gain.exponentialRampToValueAtTime(0.001, now + dur);
+    src.connect(bp); bp.connect(g); g.connect(masterComp);
+    src.start(now);
+
+    if (eff === 'vsd' || eff === 'eisen') {
+      for (let k = 0; k < 6; k++) {
+        const ct = now + 0.20 + k * 0.06 + Math.random() * 0.02;
+        const co = actx.createOscillator(), cg = actx.createGain();
+        co.type = 'sine'; co.frequency.setValueAtTime(1450 + Math.random() * 850, ct);
+        cg.gain.setValueAtTime(0.24, ct); cg.gain.exponentialRampToValueAtTime(0.001, ct + 0.016);
+        co.connect(cg); cg.connect(masterComp);
+        co.start(ct); co.stop(ct + 0.018);
+      }
+    }
+  } catch (e) {}
+}
+
+/* ==================== UI CONTROLS ==================== */
+function setPerspective(p) {
+  S.persp = p; playChime(p === 'medical' ? 659 : 523);
+  document.getElementById('btnAwam').classList.toggle('active', p === 'family');
+  document.getElementById('btnMedis').classList.toggle('active', p === 'medical');
+  document.getElementById('heroDesc').innerHTML = p === 'family'
+    ? 'Halo, Sahabat Hebat! Jantungmu bekerja seperti pompa pintar yang menjaga tubuh tetap kuat bermain dan belajar. Terkadang, di dinding rumah jantung ada “pintu kecil” sejak lahir bernama <strong>ASD</strong> atau <strong>VSD</strong>. Yuk, jelajahi cara kerjanya dengan tenang dan menyenangkan!'
+    : 'Media edukasi klinis keperawatan pediatrik: hemodinamik pirau kiri-ke-kanan (<em>Qp:Qs</em>), mekanisme 4 katup jantung, alur patofisiologi menuju hipertensi pulmonal, klasifikasi <em>Modified Ross/NYHA</em>, serta deteksi dini gagal jantung anak.';
+  renderAll();
+}
+
+function toggleAudio() {
+  S.audioOn = !S.audioOn;
+  document.getElementById('btnSfx').classList.toggle('on-emerald', S.audioOn);
+  document.getElementById('lblSfx').textContent = S.audioOn ? 'Efek Suara: Aktif' : 'Efek Suara: Nonaktif';
+  if (!S.audioOn && S.stethoOn) toggleStetho();
+  if (S.audioOn) playChime(587);
+}
+
+function toggleText() {
+  S.largeText = !S.largeText;
+  document.body.classList.toggle('large-text', S.largeText);
+  document.getElementById('btnText').classList.toggle('on-amber', S.largeText);
+  document.getElementById('lblText').textContent = S.largeText ? 'Huruf: Besar' : 'Huruf: Normal';
+  playChime(494);
+}
+
+function switchTab(id) {
+  S.tab = id; stopVoiceOver(); playChime(554);
+  document.querySelectorAll('.nav-btn').forEach(b => b.classList.toggle('active', b.dataset.tab === id));
+  document.querySelectorAll('.panel').forEach(p => p.classList.toggle('active', p.id === id));
+}
+
+function setXray(val) {
+  const v = Number(val) / 100;
+  document.getElementById('layerXray').setAttribute('opacity', (0.05 + v * 0.95).toFixed(2));
+  document.getElementById('layerShirt').setAttribute('opacity', (1 - v * 0.85).toFixed(2));
+}
+
+function setVol(v) {
+  S.vol = Number(v) / 100;
+  document.getElementById('lblVol').textContent = v + '%';
+  if (masterGain) masterGain.gain.value = S.vol;
+}
+
+function toggleStetho() {
+  unlockAudio();
+  S.stethoOn = !S.stethoOn;
+  document.getElementById('btnStetho').classList.toggle('playing', S.stethoOn);
+  document.getElementById('lblStetho').textContent = S.stethoOn ? 'Hentikan Stetoskop' : 'Mulai Stetoskop';
+  document.getElementById('monLed').classList.toggle('on', S.stethoOn);
+}
+
+function setCondition(cond) {
+  S.cond = cond; S.closed = false; S.occAnim = 0;
+  playChime(cond === 'normal' ? 523 : 587);
+  const map = { normal: 'on-emerald', asd: 'on-sky', vsd: 'on-coral', eisen: 'on-violet' };
+  ['normal', 'asd', 'vsd', 'eisen'].forEach(c => {
+    ['c1', 'c2'].forEach(pre => {
+      const el = document.getElementById(`${pre}-${c}`);
+      if (el) el.className = 'pill' + (c === cond ? ' ' + map[c] : '');
+    });
+  });
+
+  if (cond === 'asd' || cond === 'eisen') selectSpot('ics2', true);
+  else if (cond === 'vsd') selectSpot('ics4', true);
+  else selectSpot('apex', true);
+
+  const occRow = document.getElementById('occRow');
+  const btnOcc = document.getElementById('btnOcc');
+  if (cond === 'asd' || cond === 'vsd') {
+    occRow.style.display = 'flex';
+    btnOcc.classList.remove('active');
+    document.getElementById('lblOcc').textContent = cond === 'asd'
+      ? 'Simulasikan Penutupan Lubang (Regresi / Okluder ASO)'
+      : 'Simulasikan Penutupan Lubang (Okluder AMVO / Bedah)';
+  } else {
+    occRow.style.display = 'none';
+  }
+
+  syncTorso();
+  renderAll();
+}
+
+function selectSpot(spot, silent = false) {
+  S.spot = spot;
+  if (!silent) playChime(540);
+  const coords = { ics2: 'translate(216, 204)', ics4: 'translate(210, 242)', apex: 'translate(234, 268)', lung: 'translate(146, 242)' };
+  document.getElementById('stethoRing').setAttribute('transform', coords[spot]);
+  ['ics2', 'ics4', 'apex', 'lung'].forEach(s => document.getElementById('sb-' + s).classList.toggle('active', s === spot));
+  syncTorso();
+  renderT1();
+}
+
+function setSpeed(spd) {
+  S.simSpeed = spd; playChime(spd === 0.5 ? 440 : 587);
+  document.getElementById('spd1x').classList.toggle('active', spd === 1);
+  document.getElementById('spd05x').classList.toggle('active', spd === 0.5);
+}
+
+function togglePauseSim() {
+  S.simPaused = !S.simPaused;
+  document.getElementById('btnPauseSim').textContent = S.simPaused ? 'Putar' : 'Jeda';
+  document.getElementById('btnPauseSim').classList.toggle('on-amber', S.simPaused);
+  playChime(S.simPaused ? 415 : 587);
+}
+
+function toggleOccluder() {
+  S.closed = !S.closed;
+  const btn = document.getElementById('btnOcc');
+  btn.classList.toggle('active', S.closed);
+  if (S.closed) {
+    playChime(523); setTimeout(() => playChime(659), 110); setTimeout(() => playChime(784), 220);
+    document.getElementById('lblOcc').textContent = 'Lubang Tertutup Rapat (Pirau Berhenti) — Reset';
+  } else {
+    playChime(440);
+    document.getElementById('lblOcc').textContent = S.cond === 'asd'
+      ? 'Simulasikan Penutupan Lubang (Regresi / Okluder ASO)'
+      : 'Simulasikan Penutupan Lubang (Okluder AMVO / Bedah)';
+  }
+  syncTorso();
+  renderAll();
+}
+
+function syncTorso() {
+  const eff = S.closed ? 'normal' : S.cond;
+  const v = VITALS[eff];
+  document.getElementById('vHR').textContent = v.hr;
+  document.getElementById('vRR').textContent = v.rr;
+  document.getElementById('vSpO2').textContent = v.spo2;
+  document.getElementById('monMeta').textContent = `${v.label} • ${SPOT_LABELS[S.spot]}`;
+
+  const lips = document.getElementById('kidLips');
+  const nailL = document.getElementById('handNailL');
+  const nailR = document.getElementById('handNailR');
+  document.getElementById('kidSweat').setAttribute('opacity', eff === 'vsd' ? '1' : '0');
+
+  if (eff === 'eisen') {
+    lips.setAttribute('stroke', '#7C3AED'); lips.setAttribute('d', 'M179 99 Q190 96 201 99');
+    nailL.setAttribute('fill', '#7C3AED'); nailR.setAttribute('fill', '#7C3AED');
+  } else if (eff === 'vsd') {
+    lips.setAttribute('stroke', '#EF4444'); lips.setAttribute('d', 'M179 98 Q190 99 201 98');
+    nailL.setAttribute('fill', '#F5CCA3'); nailR.setAttribute('fill', '#F5CCA3');
+  } else if (eff === 'asd') {
+    lips.setAttribute('stroke', '#EF4444'); lips.setAttribute('d', 'M179 97 Q190 101 201 97');
+    nailL.setAttribute('fill', '#F5CCA3'); nailR.setAttribute('fill', '#F5CCA3');
+  } else {
+    lips.setAttribute('stroke', '#EF4444'); lips.setAttribute('d', 'M178 96 Q190 105 202 96');
+    nailL.setAttribute('fill', '#F5CCA3'); nailR.setAttribute('fill', '#F5CCA3');
+  }
+
+  const wet = eff === 'vsd' || eff === 'eisen';
+  document.getElementById('lungR').setAttribute('fill', wet ? 'url(#lungWet)' : 'url(#lungNorm)');
+  document.getElementById('lungL').setAttribute('fill', wet ? 'url(#lungWet)' : 'url(#lungNorm)');
+  document.getElementById('lungVessels').setAttribute('opacity', wet ? '0.9' : (eff === 'asd' ? '0.45' : '0.20'));
+  document.getElementById('torsoLiver').style.transform = wet ? 'scale(1.15) translateY(3px)' : 'scale(1)';
+  document.getElementById('liverLabel').textContent = wet ? 'Hepatomegali' : 'Hepar';
+}
+
+/* ==================== RENDER TAB 1 & TAB 2 ==================== */
+function renderT1() {
+  const m = S.persp === 'medical';
+  const eff = S.closed ? 'normal' : S.cond;
+  const sp = S.spot;
+  const box = document.getElementById('stethoNoteBox');
+  box.className = 'callout' + (eff === 'vsd' ? ' coral' : (eff === 'eisen' ? ' violet' : (eff === 'asd' ? ' sky' : '')));
+
+  if (sp === 'lung') {
+    box.innerHTML = (eff === 'vsd' || eff === 'eisen')
+      ? (m ? '<strong>Lapang Paru (Ronkhi Basah Halus):</strong> Kongesti kapiler paru akibat hiperperfusi menimbulkan <em>fine crackles</em> saat inspirasi dan takipnea.'
+           : '<strong>Bunyi Paru Penuh Cairan:</strong> Terdengar gemerisik halus saat menarik napas karena paru menerima aliran darah berlebih.')
+      : (m ? '<strong>Lapang Paru (Vesikuler Normal):</strong> Suara napas bersih pada kedua lapang paru tanpa ronkhi.'
+           : '<strong>Bunyi Paru Bersih:</strong> Udara keluar-masuk paru dengan lembut dan lega.');
+  } else if (eff === 'normal') {
+    box.innerHTML = m
+      ? '<strong>Normal (78 bpm):</strong> Sinus rhythm bersih; S1 tepat di puncak QRS dan S2 tunggal di akhir gelombang T.'
+      : '<strong>Detak Jantung Normal:</strong> Terdengar bunyi "LUB – DUB" yang tenang, bersih, dan teratur.';
+  } else if (eff === 'asd') {
+    box.innerHTML = sp === 'ics2'
+      ? (m ? '<strong>ASD (102 bpm, ICS 2 Kiri):</strong> Murmur ejeksi sistolik wajik + <em>wide fixed split S2</em> (A2–P2 terpisah jelas) dengan takik rSR\' halus pada ECG.'
+           : '<strong>Suara Khas ASD (Dada Kiri Atas):</strong> Terdengar desiran halus diikuti bunyi ganda "DU-DUB" karena bilik kanan memompa darah ekstra.')
+      : (m ? 'Pilih <strong>Titik 1 (Pulmonal ICS 2 Kiri)</strong> untuk mendengar <em>wide fixed split S2</em> ASD paling jelas.'
+           : 'Klik <strong>Titik 1 (Pulmonal)</strong> di dada kiri atas untuk mendengar bunyi khas ASD.');
+  } else if (eff === 'vsd') {
+    box.innerHTML = (sp === 'ics4' || sp === 'apex')
+      ? (m ? '<strong>VSD (124 bpm, ICS 4 Kiri):</strong> Murmur holosistolik kasar menyambung S1 ke S2 disertai takikardia dan QRS tinggi (LVH).'
+           : '<strong>Suara Khas VSD (Dada Kiri Bawah):</strong> Terdengar desiran panjang "LUB-SHHHHH-DUB" karena semburan darah kuat lewat lubang bawah.')
+      : (m ? 'Pilih <strong>Titik 2 (VSD ICS 4)</strong> untuk mendengar murmur pansistolik VSD paling jelas.'
+           : 'Klik <strong>Titik 2 (VSD)</strong> di dada kiri bawah untuk mendengar bunyi khas VSD.');
+  } else {
+    box.innerHTML = m
+      ? '<strong>Sindrom Eisenmenger (116 bpm, SpO₂ 78%):</strong> RBBB + inversi T (Akil, 2026) dan bunyi P2 sangat keras akibat hipertensi pulmonal berat.'
+      : '<strong>Sindrom Eisenmenger:</strong> Bunyi katup paru menggelegar keras dan bibir tampak membiru karena darah kurang oksigen masuk ke tubuh.';
+  }
+}
+
+const ANAT_DATA = {
+  tri:  { f: '<strong>Katup Trikuspid:</strong> Pintu searah antara Serambi Kanan dan Bilik Kanan agar darah biru turun dengan rapi.', m: '<strong>Katup Trikuspid:</strong> Katup AV kanan dengan korda tendinea; terbuka saat diastol dan menutup saat sistol (S1).' },
+  mit:  { f: '<strong>Katup Mitral:</strong> Pintu searah antara Serambi Kiri dan Bilik Kiri agar darah merah tidak berbalik saat dipompa.', m: '<strong>Katup Mitral (Bikuspid):</strong> Katup AV kiri bertekanan tinggi; menutup sinkron dengan trikuspid membentuk S1.' },
+  pul:  { f: '<strong>Katup Pulmonal:</strong> Pintu keluar dari Bilik Kanan menuju Paru-Paru. Pada ASD katup ini menutup lebih lambat.', m: '<strong>Katup Semilunar Pulmonal:</strong> Ejeksi RV ke arteri pulmonalis; volume overload ASD menunda penutupannya (fixed split S2).' },
+  aor:  { f: '<strong>Katup Aorta:</strong> Pintu keluar utama dari Bilik Kiri menuju Aorta untuk mengalirkan darah segar ke seluruh tubuh.', m: '<strong>Katup Semilunar Aorta:</strong> Membuka saat tekanan sistolik LV melampaui aorta; penutupannya membentuk komponen A2.' },
+  asd:  { f: '<strong>Sekat Atas (ASD):</strong> Celah di dinding antara dua Serambi. Darah merah mengalir ke kanan dan memperbesar sisi kanan.', m: '<strong>Septum Interatrial (ASD):</strong> Tersering tipe ostium secundum (~75%); defek < 5 mm berpeluang tinggi regresi spontan.' },
+  vsd:  { f: '<strong>Sekat Bawah (VSD):</strong> Celah di dinding antara dua Bilik. Semburan kuat Bilik Kiri membanjiri paru-paru.', m: '<strong>Septum Interventrikular (VSD):</strong> PJB tersering (20–30%); gradien tekanan tinggi memicu kongesti paru dan gagal jantung dini.' },
+  lung: { f: '<strong>Paru-Paru:</strong> Tempat darah biru mengambil oksigen hingga berubah menjadi merah cerah.', m: '<strong>Sirkulasi Pulmonal:</strong> Rasio normal Qp:Qs 1:1; hiperperfusi kronis (>1,5:1) memicu peningkatan mPAP dan PVR.' }
+};
+
+function selectAnat(k) {
+  S.anat = k; playChime(523);
+  ['tri', 'mit', 'pul', 'aor', 'asd', 'vsd', 'lung'].forEach(id => document.getElementById('ac-' + id).classList.toggle('active', id === k));
+  renderT2();
+}
+
+function renderT2() {
+  const m = S.persp === 'medical';
+  const eff = S.closed ? 'normal' : S.cond;
+  const box = document.getElementById('simSummaryBox');
+  box.className = 'callout' + (eff === 'vsd' ? ' coral' : (eff === 'eisen' ? ' violet' : (eff === 'asd' ? ' sky' : '')));
+
+  const sum = {
+    normal: { f: '<strong>Jantung Normal:</strong> Keempat katup membuka-menutup teratur. Darah biru berubah merah cerah di paru-paru lalu dipompa ke seluruh tubuh.', m: '<strong>Sirkulasi Normal (Qp:Qs 1:1):</strong> Pemisahan penuh sirkulasi pulmonal dan sistemik dengan bukaan sinkron katup AV dan semilunar.' },
+    asd:    { f: '<strong>ASD (Celah Atas):</strong> Darah merah dari Serambi Kiri menyeberang ke Serambi Kanan (ungu), membuat ruang kanan melebar.', m: '<strong>ASD:</strong> Pirau L-to-R interatrial (LA ~8 mmHg → RA ~4 mmHg) menyebabkan dilatasi RA/RV dan penundaan penutupan katup pulmonal.' },
+    vsd:    { f: '<strong>VSD (Celah Bawah):</strong> Pompa Bilik Kiri menyemburkan darah deras ke Bilik Kanan dan membanjiri paru-paru.', m: '<strong>VSD:</strong> Pirau sistolik bergradien tinggi (LV ~120 mmHg → RV ~25 mmHg) memicu hiperperfusi pulmonal masif dan dilatasi LA/LV.' },
+    eisen:  { f: '<strong>Sindrom Eisenmenger:</strong> Pembuluh paru menyempit kaku sehingga darah biru berbalik dari kanan ke kiri masuk ke Aorta.', m: '<strong>Sindrom Eisenmenger:</strong> PVR >= 5 WU & hipertrofi RV membalikkan pirau (R-to-L) ke aorta; penutupan defek dikontraindikasikan.' }
+  };
+
+  box.innerHTML = S.closed
+    ? (m ? '<strong>Okluder Terpasang (ASO / AMVO):</strong> Cakram penutup menghentikan pirau L-to-R sehingga ukuran ruang jantung berangsur normal dalam 6–12 bulan.'
+         : '<strong>Lubang Tertutup Rapat!</strong> Payung okluder menghentikan kebocoran sehingga darah dan keempat katup kembali bekerja tenang.')
+    : sum[eff][m ? 'm' : 'f'];
+
+  document.getElementById('anatDetailBox').innerHTML = ANAT_DATA[S.anat][m ? 'm' : 'f'];
+}
+
+/* ==================== TAB 3: PATOFISIOLOGI 5 TAHAP ==================== */
+const PATHO = {
+  asd: {
+    early: [
+      { s: 'Celah Atas', t: '1. Celah di Sekat Serambi', f: 'Ada lubang kecil di dinding pemisah Serambi Kiri dan Kanan sejak lahir.', m: 'Defek septum interatrial (tersering ostium secundum di fossa ovalis).', b: [42, '1,4 : 1', 38, 'Ringan', 98, '98%'] },
+      { s: 'Pirau Kiri-Kanan', t: '2. Darah Bocor ke Kanan', f: 'Darah merah mengalir dari kiri ke kanan karena tekanan kiri sedikit lebih tinggi.', m: 'Pirau kiri-ke-kanan (L-to-R shunt) dipengaruhi ukuran defek dan komplians RV.', b: [58, '1,7 : 1', 54, 'Sedang', 98, '98%'] },
+      { s: 'Kanan Melebar', t: '3. Ruang Kanan Melebar', f: 'Serambi dan Bilik Kanan menampung darah ganda sehingga ukurannya melebar.', m: 'Volume overload kronis memicu dilatasi RA & RV serta wide fixed split S2.', b: [74, '2,0 : 1', 68, 'Meningkat', 97, '97%'] },
+      { s: 'Paru Penuh', t: '4. Paru Kebanjiran Darah', f: 'Kelebihan darah dipompa ke paru sehingga anak lebih mudah batuk pilek.', m: 'Hiperperfusi sirkulasi pulmonal (Qp:Qs > 1,5:1) meningkatkan infeksi saluran napas.', b: [86, '> 2,2 : 1', 78, 'Tinggi', 96, '96%'] },
+      { s: 'Cepat Lelah', t: '5. Anak Cepat Lelah', f: 'Energi terkuras oleh kerja jantung ekstra sehingga anak mudah lelah saat bermain.', m: 'Penurunan preload efektif LV (D-shaped LV) memicu intoleransi aktivitas.', b: [90, '> 2,5 : 1', 84, 'Ekstra Berat', 95, '95%'] }
+    ],
+    late: [
+      { s: 'Pirau Lama', t: '1. Pirau Berlangsung Bertahun-tahun', f: 'Lubang besar (> 8–10 mm) yang tidak ditutup terus menekan pembuluh paru.', m: 'Stres geser kronis mencederai endotel arteri pulmonalis.', b: [84, '> 2,2 : 1', 76, 'Tinggi', 94, '94%'] },
+      { s: 'Paru Kaku', t: '2. Pembuluh Paru Menebal', f: 'Dinding pembuluh paru menebal dan menyempit untuk menahan banjir darah.', m: 'Pulmonary vascular remodeling menaikkan PVR secara progresif.', b: [70, 'Menyempit', 84, 'Berat', 89, '89%'] },
+      { s: 'Tekanan Tinggi', t: '3. Hipertensi Pulmonal', f: 'Tekanan darah di paru melonjak sangat tinggi.', m: 'mPAP >= 20 mmHg & PVR >= 5 WU memicu hipertrofi RV berat.', b: [52, 'mPAP >= 20', 90, 'Sangat Berat', 84, '84%'] },
+      { s: 'Aliran Berbalik', t: '4. Arah Darah Berbalik', f: 'Darah kurang oksigen berbalik dari kanan ke kiri masuk ke seluruh tubuh.', m: 'PVR melampaui SVR memicu pembalikan pirau R-to-L (Sindrom Eisenmenger).', b: [36, 'R-to-L', 94, 'Kritis', 78, '78%'] },
+      { s: 'Sianosis', t: '5. Bibir Membiru Menetap', f: 'Bibir dan kuku tampak biru; penutupan lubang tidak lagi aman dilakukan.', m: 'Sianosis sentral, polisitemia sekunder, dan kontraindikasi penutupan defek.', b: [28, 'Tetap R-to-L', 96, 'Maksimal', 74, '74%'] }
+    ]
+  },
+  vsd: {
+    early: [
+      { s: 'Lubang Bawah', t: '1. Lubang di Sekat Bilik', f: 'Ada lubang di dinding pemisah Bilik Kiri dan Bilik Kanan sejak lahir.', m: 'Defek septum interventrikular (perimembranous, muskuler, subarterial).', b: [50, '1,6 : 1', 48, 'Sedang', 97, '97%'] },
+      { s: 'Semburan Kuat', t: '2. Darah Menyembur Deras', f: 'Pompa Bilik Kiri yang kuat menyemburkan darah deras ke Bilik Kanan.', m: 'Gradien sistolik tinggi LV (~120 mmHg) ke RV (~25 mmHg) memicu murmur pansistolik.', b: [74, '2,0 : 1', 68, 'Meningkat', 96, '96%'] },
+      { s: 'Kongesti Paru', t: '3. Paru Penuh Cairan', f: 'Paru-paru kebanjiran darah sehingga bayi bernapas cepat dan mudah radang paru.', m: 'Hiperperfusi pulmonal masif memicu kongesti paru dan bronkopneumonia berulang.', b: [88, '> 2,4 : 1', 82, 'Tinggi', 95, '95%'] },
+      { s: 'Kardiomegali', t: '4. Jantung Membesar', f: 'Jantung bekerja ekstra keras sehingga ukurannya membesar (kardiomegali).', m: 'Aliran balik vena pulmonalis memicu dilatasi LA, LVH, dan penurunan curah ke aorta.', b: [92, '> 2,6 : 1', 88, 'Sangat Tinggi', 94, '94%'] },
+      { s: 'Gagal Tumbuh', t: '5. Lelah Menyusu &amp; Berat Seret', f: 'Bayi cepat terengah-engah saat menyusu, berkeringat dingin, dan berat badan sulit naik.', m: 'Feeding fatigue dan hipermetabolisme memicu failure to thrive dan gagal jantung.', b: [94, '> 2,8 : 1', 92, 'Ekstra Berat', 93, '93%'] }
+    ],
+    late: [
+      { s: 'Tekanan Dini', t: '1. Paru Tertekan Sejak Dini', f: 'Tekanan kuat Bilik Kiri langsung menerpa pembuluh paru sejak usia bayi.', m: 'Transmisi langsung tekanan sistolik LV mempercepat kerusakan vaskular paru.', b: [86, '> 2,5 : 1', 82, 'Tinggi', 93, '93%'] },
+      { s: 'Paru Kaku', t: '2. Pembuluh Paru Menyempit', f: 'Dinding pembuluh paru menebal permanen sehingga darah sulit lewat.', m: 'Fibrosis intima dan hipertrofi media menaikkan PVR secara ireversibel.', b: [64, 'Menyempit', 88, 'Berat', 88, '88%'] },
+      { s: 'Bilik Tebal', t: '3. Otot Bilik Kanan Menebal', f: 'Bilik Kanan menebalkan ototnya hingga tekanannya menyamai Bilik Kiri.', m: 'Hipertrofi ventrikel kanan berat (RVH) menyeimbangkan tekanan kedua ventrikel.', b: [46, 'Seimbang', 92, 'Sangat Berat', 83, '83%'] },
+      { s: 'Pirau Terbalik', t: '4. Darah Biru Masuk Bilik Kiri', f: 'Darah kurang oksigen berbalik ke Bilik Kiri lalu dipompa ke tubuh.', m: 'Bidirectional shunt dominan R-to-L (Sindrom Eisenmenger) menurunkan SpO2.', b: [34, 'R-to-L', 95, 'Kritis', 78, '78%'] },
+      { s: 'Biru & Tabuh', t: '5. Bibir Biru &amp; Jari Tabuh', f: 'Bibir membiru menetap dan ujung jari membulat (clubbing finger).', m: 'Hipoksemia kronis memicu sianosis sentral, clubbing finger, dan eritrositosis.', b: [26, 'Tetap R-to-L', 98, 'Maksimal', 74, '74%'] }
+    ]
+  }
+};
+
+function setPathoType(t) {
+  S.pType = t; playChime(523);
+  document.getElementById('pt-asd').className = 'pill' + (t === 'asd' ? ' on-sky' : '');
+  document.getElementById('pt-vsd').className = 'pill' + (t === 'vsd' ? ' on-coral' : '');
+  renderT3();
+}
+
+function setPathoCourse(c) {
+  S.pCourse = c; playChime(c === 'late' ? 440 : 587);
+  document.getElementById('pc-early').className = 'pill' + (c === 'early' ? ' on-emerald' : '');
+  document.getElementById('pc-late').className = 'pill' + (c === 'late' ? ' on-violet' : '');
+  renderT3();
+}
+
+function selectPStep(i) { S.pStep = i; playChime(480 + i * 36); renderT3(); }
+function stepPatho(d) { selectPStep((S.pStep + d + 5) % 5); }
+
+function renderT3() {
+  const m = S.persp === 'medical';
+  const steps = PATHO[S.pType][S.pCourse];
+  const late = S.pCourse === 'late';
+
+  const fIcons = [
+    '<circle cx="16" cy="16" r="10" stroke="#0284C7" stroke-width="2.5" fill="#E8F4FC" stroke-dasharray="4 3"/>',
+    '<path d="M24 16 H8 M8 16 L13 11 M8 16 L13 21" stroke="#7C3AED" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>',
+    '<path d="M16 26 C16 26 7 20 7 13 C7 9.5 10 7 13 7 C14.6 7 15.6 8 16 9 C16.4 8 17.4 7 19 7 C22 7 25 9.5 25 13 C25 20 16 26 16 26 Z" fill="#EF4444"/>',
+    '<ellipse cx="11" cy="16" rx="5" ry="9" fill="#FECACA" stroke="#EF4444" stroke-width="1.8"/><ellipse cx="21" cy="16" rx="5" ry="9" fill="#FECACA" stroke="#EF4444" stroke-width="1.8"/>',
+    '<rect x="7" y="10" width="18" height="12" rx="3" stroke="#F59E0B" stroke-width="2" fill="#FFFBEB"/><rect x="10" y="13" width="7" height="6" rx="1" fill="#F59E0B"/>'
+  ];
+
+  document.getElementById('flowRow').innerHTML = steps.map((st, i) => `
+    <div class="f-card ${late ? 'late' : ''} ${S.pStep === i ? 'active' : ''}" onclick="selectPStep(${i})">
+      <svg class="f-ico" viewBox="0 0 32 32" fill="none">${fIcons[i]}</svg>
+      <div class="f-lbl">${i + 1}. ${st.s}</div>
+    </div>
+    ${i < 4 ? `<svg class="f-arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><line x1="4" y1="12" x2="18" y2="12"/><polyline points="13 7 18 12 13 17"/></svg>` : ''}
+  `).join('');
+
+  const cur = steps[S.pStep];
+  document.getElementById('pathoBox').className = 'callout' + (late ? ' coral' : ' sky');
+  document.getElementById('pathoTag').textContent = `${S.pType.toUpperCase()} • ${late ? 'Komplikasi Lanjut' : 'Fase Awal'} • Tahap ${S.pStep + 1} / 5`;
+  document.getElementById('pathoTitle').innerHTML = cur.t;
+  document.getElementById('pathoBody').innerHTML = m ? cur.m : cur.f;
+
+  document.getElementById('hmB1').style.width = cur.b[0] + '%'; document.getElementById('hmV1').textContent = cur.b[1];
+  document.getElementById('hmB2').style.width = cur.b[2] + '%'; document.getElementById('hmV2').textContent = cur.b[3];
+  document.getElementById('hmB3').style.width = cur.b[4] + '%';
+  document.getElementById('hmB3').style.backgroundColor = cur.b[4] < 86 ? 'var(--violet)' : 'var(--emerald)';
+  document.getElementById('hmV3').textContent = cur.b[5];
+}
+
+/* ==================== TAB 4: SYMPTOMS & RADAR DETEKSI DINI ==================== */
+const SYMS = {
+  infant: [
+    { ico: '#0284C7', tf: 'Lelah Saat Menyusu', tm: 'Feeding Fatigue', df: 'Bayi berhenti mengisap setiap beberapa menit untuk mengambil napas.', dm: 'Koordinasi isap-telan-napas terganggu akibat takipnea dan penurunan curah jantung.' },
+    { ico: '#F59E0B', tf: 'Dahi Berkeringat Dingin', tm: 'Diaforesis Kranial', df: 'Kepala dan dahi basah keringat dingin saat menyusu meski ruangan sejuk.', dm: 'Aktivasi simpatis kompensatorik akibat peningkatan kerja miokard.' },
+    { ico: '#EF4444', tf: 'Napas Cepat &amp; Cekung', tm: 'Takipnea &amp; Retraksi', df: 'Napas cepat (&gt;50x/mnt) disertai tarikan kulit di sela tulang iga.', dm: 'Kongesti kapiler paru menurunkan komplians paru sehingga memicu retraksi.' },
+    { ico: '#10B981', tf: 'Berat Badan Sulit Naik', tm: 'Failure to Thrive', df: 'Berat badan mendatar karena kalori habis dipakai jantung bekerja ekstra.', dm: 'Defisit asupan kalori disertai hipermetabolisme kardiorespirasi.' }
+  ],
+  child: [
+    { ico: '#EF4444', tf: 'Cepat Lelah Bermain', tm: 'Dispnea d’Effort', df: 'Anak lebih cepat berhenti berlari dibanding temannya untuk mengatur napas.', dm: 'Keterbatasan peningkatan curah jantung sistemik saat aktivitas fisik.' },
+    { ico: '#0284C7', tf: 'Sering Batuk &amp; Radang Paru', tm: 'Bronkopneumonia Berulang', df: 'Paru penuh aliran darah membuat anak sering batuk pilek berulang.', dm: 'Kongesti vaskular pulmonal mengganggu klirens mukosilier saluran napas.' },
+    { ico: '#F59E0B', tf: 'Dada Berdebar &amp; Bising', tm: 'Palpitasi &amp; Murmur', df: 'Dada kiri terasa berdebar dan terdengar bunyi aliran tambahan lewat stetoskop.', dm: 'Murmur holosistolik (VSD) atau midsistolik + fixed split S2 (ASD).' },
+    { ico: '#7C3AED', tf: 'Bibir Biru (Bila Lanjut)', tm: 'Sianosis Sentral', df: 'Jika lubang besar terlambat ditangani, bibir dan kuku tampak kebiruan.', dm: 'Indikator hipertensi pulmonal berat dengan pembalikan pirau R-to-L.' }
+  ]
+};
+
+const ROSS_CARDS = [
+  { id: 1, col: '#10B981', tag: 'KELAS I', lbl: 'Main Ceria', f: '<strong>Kelas I (Tanpa Gejala):</strong> Anak aktif bermain dan menyusu normal tanpa sesak.', m: '<strong>Modified Ross Kelas I (15,7%):</strong> Asimtomatik; umumnya defek kecil (Qp:Qs < 1,5:1).', svg: '<circle cx="24" cy="18" r="9" fill="#FFE6D0"/><path d="M20 19 Q24 23 28 19" stroke="#10B981" stroke-width="2" fill="none"/><rect x="14" y="29" width="20" height="14" rx="6" fill="#10B981"/>' },
+  { id: 2, col: '#0284C7', tag: 'KELAS II (70,4%)', lbl: 'Istirahat Sebentar', f: '<strong>Kelas II (Gejala Ringan — Terbanyak):</strong> Sedikit sesak/berkeringat saat menyusu atau berlari.', m: '<strong>Modified Ross Kelas II (70,4%, Defina et al., 2026):</strong> Takipnea/diaforesis ringan saat menyusu tanpa gagal tumbuh berat.', svg: '<circle cx="24" cy="18" r="9" fill="#FFE6D0"/><path d="M20 20 Q24 21 28 20" stroke="#0284C7" stroke-width="2" fill="none"/><rect x="14" y="29" width="20" height="14" rx="6" fill="#0284C7"/>' },
+  { id: 3, col: '#F59E0B', tag: 'KELAS III', lbl: 'Lelah Menyusu', f: '<strong>Kelas III (Gejala Bermakna):</strong> Sangat cepat lelah menyusu, keringat dingin, dan berat badan sulit naik.', m: '<strong>Modified Ross Kelas III (13,9%):</strong> Takipnea/diaforesis nyata saat menyusu (>40 mnt) + failure to thrive.', svg: '<circle cx="24" cy="18" r="9" fill="#FFE6D0"/><circle cx="34" cy="14" r="3" fill="#0EA5E9"/><rect x="14" y="29" width="20" height="14" rx="6" fill="#F59E0B"/>' },
+  { id: 4, col: '#EF4444', tag: 'KELAS IV', lbl: 'Sesak Saat Diam', f: '<strong>Kelas IV (Bahaya / IGD):</strong> Sesak napas dan dada cekung bahkan saat berbaring diam. Segera ke IGD!', m: '<strong>Modified Ross Kelas IV:</strong> Gejala gagal jantung muncul saat istirahat (takipnea berat, retraksi, hepatomegali). Indikasi IGD.', svg: '<circle cx="24" cy="18" r="9" fill="#FFE6D0"/><path d="M20 21 Q24 18 28 21" stroke="#EF4444" stroke-width="2" fill="none"/><rect x="14" y="29" width="20" height="14" rx="6" fill="#EF4444"/>' }
+];
+
+const RADAR_SIGNS = [
+  { id: 'r1', w: 2, f: 'Napas Cepat Saat Tidur &amp; Dada Cekung', m: 'Takipnea Istirahat &amp; Retraksi Dada', ico: '<path d="M5 12 Q12 17 19 12 M5 17 Q12 22 19 17" stroke="#EF4444" stroke-width="2.4" fill="none" stroke-linecap="round"/>' },
+  { id: 'r2', w: 1, f: 'Dahi Berkeringat Dingin Saat Menyusu', m: 'Diaforesis Kranial Saat Menyusu', ico: '<path d="M12 4 C12 4 17 11 17 14.5 C17 17.5 14.8 20 12 20 C9.2 20 7 17.5 7 14.5 C7 11 12 4 12 4 Z" fill="#0EA5E9"/>' },
+  { id: 'r3', w: 1, f: 'Berhenti Menyusu &amp; Muntah Berulang', m: 'Interrupted Feeding / Muntah', ico: '<rect x="7" y="7" width="10" height="13" rx="3" stroke="#0284C7" stroke-width="2" fill="#E8F4FC"/><rect x="9" y="3" width="6" height="4" rx="1.5" fill="#F59E0B"/>' },
+  { id: 'r4', w: 1, f: 'Berat Badan Tidak Naik', m: 'Failure to Thrive', ico: '<rect x="4" y="5" width="16" height="14" rx="4" stroke="#F59E0B" stroke-width="2" fill="#FFFBEB"/><path d="M12 9 V15 M12 15 L9 12 M12 15 L15 12" stroke="#EF4444" stroke-width="2.2" stroke-linecap="round"/>' },
+  { id: 'r5', w: 2, f: 'Bengkak Kelopak Mata / Perut Kanan', m: 'Edema Periorbital &amp; Hepatomegali', ico: '<ellipse cx="12" cy="12" rx="8" ry="5.5" fill="#FECACA" stroke="#EF4444" stroke-width="2"/>' },
+  { id: 'r6', w: 3, f: 'Bibir &amp; Kuku Membiru (Sianosis)', m: 'Sianosis Sentral (SpO₂ &lt; 90%)', ico: '<path d="M6 13 Q12 18 18 13" stroke="#7C3AED" stroke-width="3.5" stroke-linecap="round" fill="none"/>' }
+];
+
+function setAge(a) {
+  S.age = a; playChime(540);
+  document.getElementById('age-infant').className = 'pill' + (a === 'infant' ? ' on-sky' : '');
+  document.getElementById('age-child').className = 'pill' + (a === 'child' ? ' on-sky' : '');
+  renderT4();
+}
+
+function setAct(a) {
+  S.act = a; playChime(a === 'play' ? 660 : (a === 'feed' ? 580 : 480));
+  ['rest', 'feed', 'play'].forEach(id => document.getElementById('act-' + id).className = 'pill' + (id === a ? ' on-emerald' : ''));
+  renderT4();
+}
+
+function selectRoss(r) { S.ross = r; playChime(460 + r * 45); renderT4(); }
+function toggleRadar(id) {
+  if (S.radarChecks.has(id)) { S.radarChecks.delete(id); playChime(420); }
+  else { S.radarChecks.add(id); playChime(620); }
+  renderT4();
+}
+function resetRadar() { S.radarChecks.clear(); playChime(480); renderT4(); }
+
+function renderT4() {
+  const m = S.persp === 'medical';
+
+  document.getElementById('symGrid').innerHTML = SYMS[S.age].map(s => `
+    <div class="sym-card">
+      <div class="sym-ico" style="background:${s.ico}1A;">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="${s.ico}" stroke-width="2.4" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><line x1="12" y1="8" x2="12" y2="12"/><circle cx="12" cy="16" r="1" fill="${s.ico}"/></svg>
+      </div>
+      <div>
+        <div style="font-weight:800; font-size:0.9rem; margin-bottom:2px;">${m ? s.tm : s.tf}</div>
+        <div style="font-size:0.82rem; color:var(--text-sub);">${m ? s.dm : s.df}</div>
+      </div>
+    </div>`).join('');
+
+  const sceneEl = document.getElementById('actSvg');
+  const bE = document.getElementById('actBE'), vE = document.getElementById('actVE');
+  const bR = document.getElementById('actBR'), vR = document.getElementById('actVR');
+  const tip = document.getElementById('actTip');
+
+  if (S.act === 'rest') {
+    sceneEl.innerHTML = `<svg width="118" height="90" viewBox="0 0 118 90"><rect x="10" y="54" width="98" height="22" rx="8" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="2"/><circle cx="34" cy="44" r="14" fill="#FFE6D0"/><path d="M29 44 Q34 48 39 44" stroke="#1E293B" stroke-width="2" fill="none"/><text x="72" y="34" font-size="14" font-weight="800" fill="#0284C7">Zzz</text></svg>`;
+    bE.style.width = '92%'; bE.style.backgroundColor = 'var(--emerald)'; vE.textContent = '92% (Penuh)';
+    bR.style.width = '28%'; vR.textContent = m ? '24–30 x/mnt (Stabil)' : 'Tenang';
+    tip.textContent = m ? 'Posisi semi-Fowler nyaman membantu ekspansi paru optimal.' : 'Saat tidur tenang, jantung beristirahat dengan nyaman.';
+  } else if (S.act === 'feed') {
+    sceneEl.innerHTML = `<svg width="118" height="90" viewBox="0 0 118 90"><circle cx="48" cy="46" r="20" fill="#FFE6D0"/><circle cx="42" cy="43" r="2.5" fill="#1E293B"/><circle cx="54" cy="43" r="2.5" fill="#1E293B"/><rect x="74" y="26" width="20" height="38" rx="6" fill="#FFFFFF" stroke="#0284C7" stroke-width="2"/><rect x="76" y="42" width="16" height="20" rx="3" fill="#BAE6FD"/><rect x="79" y="18" width="10" height="8" rx="3" fill="#F59E0B"/></svg>`;
+    bE.style.width = '50%'; bE.style.backgroundColor = 'var(--amber)'; vE.textContent = '50% (Cepat Lelah)';
+    bR.style.width = '72%'; vR.textContent = m ? '48–58 x/mnt + Diaforesis' : 'Napas Cepat & Berkeringat';
+    tip.textContent = m ? 'Berikan nutrisi porsi kecil tapi sering (120–150 kkal/kgBB/hari) posisi semi-Fowler.' : 'Berikan susu/makan porsi kecil tapi sering dengan jeda istirahat.';
+  } else {
+    sceneEl.innerHTML = `<svg width="118" height="90" viewBox="0 0 118 90"><circle cx="59" cy="28" r="14" fill="#FFE6D0"/><path d="M59 42 L59 64 M59 48 L40 58 M59 48 L78 40 M59 64 L44 82 M59 64 L76 78" stroke="#EF4444" stroke-width="5" stroke-linecap="round"/><circle cx="88" cy="74" r="8" fill="#F59E0B"/></svg>`;
+    bE.style.width = '26%'; bE.style.backgroundColor = 'var(--coral)'; vE.textContent = '26% (Butuh Istirahat)';
+    bR.style.width = '88%'; vR.textContent = m ? 'Dispnea d’Effort + Takikardia' : 'Terengah-engah';
+    tip.textContent = m ? 'Terapkan paced play; hentikan aktivitas bila muncul dispnea atau pucat.' : 'Ajarkan anak segera duduk istirahat begitu merasa dada berdebar.';
+  }
+
+  document.getElementById('rossGrid').innerHTML = ROSS_CARDS.map(c => `
+    <div class="ross-card ${S.ross === c.id ? 'active' : ''}" onclick="selectRoss(${c.id})">
+      <svg width="48" height="48" viewBox="0 0 48 48" style="display:block; margin:0 auto 4px;">${c.svg}</svg>
+      <div style="font-size:0.7rem; font-weight:800; color:${c.col};">${c.tag}</div>
+      <div style="font-size:0.84rem; font-weight:800;">${c.lbl}</div>
+    </div>`).join('');
+
+  const curRoss = ROSS_CARDS[S.ross - 1];
+  document.getElementById('rossBox').innerHTML = m ? curRoss.m : curRoss.f;
+
+  document.getElementById('radarCards').innerHTML = RADAR_SIGNS.map(it => {
+    const on = S.radarChecks.has(it.id);
+    return `
+      <div class="chk-card ${on ? 'checked' : ''}" onclick="toggleRadar('${it.id}')">
+        <div class="chk-ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none">${it.ico}</svg></div>
+        <div style="font-size:0.81rem; font-weight:800; line-height:1.25;">${m ? it.m : it.f}</div>
+      </div>`;
+  }).join('');
+
+  const has = (id) => S.radarChecks.has(id);
+  document.getElementById('avRetract').setAttribute('opacity', has('r1') ? '1' : '0');
+  document.getElementById('avSweat').setAttribute('opacity', has('r2') ? '1' : '0');
+  document.getElementById('avBottle').setAttribute('opacity', has('r3') ? '1' : '0');
+  document.getElementById('avScale').setAttribute('opacity', has('r4') ? '1' : '0');
+  document.getElementById('avLidL').setAttribute('opacity', has('r5') ? '0.85' : '0');
+  document.getElementById('avLidR').setAttribute('opacity', has('r5') ? '0.85' : '0');
+  document.getElementById('avHepar').setAttribute('opacity', has('r5') ? '0.75' : '0');
+
+  const cyan = has('r6');
+  document.getElementById('avLips').setAttribute('stroke', cyan ? '#7C3AED' : '#EF4444');
+  document.getElementById('avLips').setAttribute('d', (cyan || has('r1')) ? 'M111 68 Q120 64 129 68' : 'M111 65 Q120 71 129 65');
+  document.getElementById('avHandL').setAttribute('fill', cyan ? '#C4B5FD' : '#FFE6D0');
+  document.getElementById('avHandR').setAttribute('fill', cyan ? '#C4B5FD' : '#FFE6D0');
+
+  let wSum = 0, redFlag = false;
+  RADAR_SIGNS.forEach(s => { if (has(s.id)) { wSum += s.w; if (s.w >= 2) redFlag = true; } });
+  const card = document.getElementById('triageCard');
+  const needle = document.getElementById('radarNeedle');
+  card.className = 'triage-card';
+
+  if (S.radarChecks.size === 0) {
+    needle.style.transform = 'rotate(-64deg)';
+    document.getElementById('trTag').textContent = 'ZONA HIJAU • KONDISI STABIL';
+    document.getElementById('trTitle').textContent = m ? 'Hemodinamik Terkompensasi' : 'Kondisi Anak Aman & Stabil';
+    document.getElementById('trDesc').textContent = m
+      ? 'Lanjutkan nutrisi adekuat, kebersihan gigi/mulut (cegah endokarditis), dan kontrol ekokardiografi berkala.'
+      : 'Lanjutkan makanan bergizi, jaga kebersihan gigi dan tangan, serta kontrol rutin sesuai jadwal dokter.';
+  } else if (!redFlag && wSum <= 2) {
+    card.classList.add('yellow');
+    needle.style.transform = 'rotate(0deg)';
+    document.getElementById('trTag').textContent = 'ZONA KUNING • WASPADA (KONSUL POLI)';
+    document.getElementById('trTitle').textContent = m ? 'Tanda Awal Peningkatan Beban Jantung' : 'Waspada — Jadwalkan Kontrol Dokter';
+    document.getElementById('trDesc').textContent = m
+      ? 'Posisikan semi-Fowler saat makan, berikan porsi kecil sering, pantau BB harian, dan evaluasi ke poli kardiologi anak.'
+      : 'Posisikan kepala agak tegak (semi-Fowler) saat menyusu, beri porsi kecil sering, dan segera konsultasi ke dokter anak.';
+  } else {
+    card.classList.add('red');
+    needle.style.transform = 'rotate(64deg)';
+    document.getElementById('trTag').textContent = 'ZONA MERAH • SEGERA KE IGD!';
+    document.getElementById('trTitle').textContent = m ? 'Waspada Gagal Jantung Dekompensata' : 'Tanda Bahaya — Segera Bawa ke IGD!';
+    document.getElementById('trDesc').textContent = m
+      ? 'Posisikan semi-Fowler 30°–45°, tunda asupan oral saat sesak berat, pantau SpO₂/TTV, dan rujuk segera ke IGD.'
+      : 'Segera posisikan anak setengah duduk (30°–45°), jangan paksa minum saat sesak berat, dan bawa ke IGD terdekat.';
+  }
+}
+
+/* ==================== TAB 5: QUIZ ==================== */
+const QUIZZES = [
+  {
+    qf: '1. Di manakah letak perbedaan utama lubang pada ASD dan VSD?',
+    qm: '1. Secara anatomis, apa perbedaan mendasar antara ASD dan VSD?',
+    opts: ['ASD di sekat ruang atas (serambi), sedangkan VSD di sekat ruang bawah (bilik)', 'ASD di pembuluh darah luar, sedangkan VSD di katup paru', 'ASD selalu biru sejak lahir, sedangkan VSD tidak pernah bergejala'],
+    ans: 0,
+    ef: 'Tepat! ASD adalah lubang sekat atas (serambi), sedangkan VSD di sekat bawah (bilik).',
+    em: 'Benar. ASD adalah defek septum interatrial (LA ke RA), sedangkan VSD adalah defek septum interventrikular.'
+  },
+  {
+    qf: '2. Mengapa bayi dengan VSD sering berhenti menyusu dan dahinya berkeringat?',
+    qm: '2. Mekanisme apa yang menyebabkan feeding fatigue dan diaforesis pada bayi VSD?',
+    opts: ['Karena bayi tidak suka rasa susu', 'Karena menyusu butuh energi besar sementara jantung bekerja ekstra dan paru penuh darah', 'Karena suhu ruangan terlalu panas'],
+    ans: 1,
+    ef: 'Benar! Menyusu adalah aktivitas berat bagi bayi; kerja jantung ekstra memicu keringat dingin dan cepat lelah.',
+    em: 'Tepat. Penurunan curah jantung sistemik, kongesti paru, dan aktivasi simpatis memicu diaforesis dan kelelahan menyusu.'
+  },
+  {
+    qf: '3. Bagaimana penanganan awal lubang ASD kecil (< 5 mm) tanpa gejala pada bayi?',
+    qm: '3. Berdasarkan Amadea et al. (2025), bagaimana tatalaksana ASD secundum < 5 mm asimtomatik?',
+    opts: ['Harus langsung operasi pada usia 1 bulan', 'Dipantau berkala dengan USG jantung karena berpeluang besar menutup sendiri (regresi spontan)', 'Tidak perlu pernah diperiksakan lagi'],
+    ans: 1,
+    ef: 'Betul! Lubang ASD kecil (< 5 mm) pada bayi berpeluang tinggi mengecil dan menutup alami.',
+    em: 'Benar. Defek ASD secundum < 5 mm tanpa dilatasi RV memiliki peluang regresi spontan tinggi dalam 2 tahun pertama.'
+  },
+  {
+    qf: '4. Manakah tanda bahaya Zona Merah gagal jantung yang harus segera dibawa ke IGD?',
+    qm: '4. Manakah temuan klinis gagal jantung dekompensata (Zona Merah) yang memerlukan rujukan IGD?',
+    opts: ['Anak aktif bermain dan tidur nyenyak', 'Napas sangat cepat saat diam, dada cekung, bengkak mata/kaki, atau bibir membiru', 'Keringat ringan setelah bermain di luar'],
+    ans: 1,
+    ef: 'Tepat! Sesak saat diam, dada cekung, bengkak, atau bibir membiru harus segera dibawa ke IGD.',
+    em: 'Benar. Takipnea saat istirahat, retraksi berat, edema/hepatomegali, dan sianosis sentral merupakan indikasi IGD.'
+  }
+];
+
+function ansQuiz(qi, oi) {
+  if (S.qAns[qi] !== undefined) return;
+  S.qAns[qi] = oi;
+  if (oi === QUIZZES[qi].ans) { playChime(587); setTimeout(() => playChime(784), 95); }
+  else { playChime(330, 0.16); }
+  renderT5();
+}
+function resetQuiz() { S.qAns = {}; playChime(523); renderT5(); }
+
+function renderT5() {
+  const m = S.persp === 'medical';
+  let score = 0;
+  Object.keys(S.qAns).forEach(k => { if (S.qAns[k] === QUIZZES[k].ans) score++; });
+  document.getElementById('qScore').textContent = `Skor: ${score} / 4 ${'★'.repeat(score)}`;
+
+  document.getElementById('quizWrap').innerHTML = QUIZZES.map((q, qi) => {
+    const ch = S.qAns[qi], done = ch !== undefined;
+    return `
+      <div class="quiz-box">
+        <div style="font-weight:800; font-size:0.92rem;">${m ? q.qm : q.qf}</div>
+        ${q.opts.map((o, oi) => {
+          let cls = 'q-opt';
+          if (done) { if (oi === q.ans) cls += ' correct'; else if (oi === ch) cls += ' wrong'; }
+          return `<button type="button" class="${cls}" onclick="ansQuiz(${qi}, ${oi})">${o}</button>`;
+        }).join('')}
+        <div class="q-fb" style="display:${done ? 'block' : 'none'};">
+          <strong>${done && ch === q.ans ? 'Tepat!' : 'Penjelasan:'}</strong> ${m ? q.em : q.ef}
+        </div>
+      </div>`;
+  }).join('');
+}
+
+function toggleBiblio() {
+  const l = document.getElementById('bibList'), t = document.getElementById('bibToggle');
+  const hid = l.style.display === 'none';
+  l.style.display = hid ? 'block' : 'none';
+  t.textContent = hid ? 'Sembunyikan' : 'Tampilkan';
+}
+
+/* ==================== UNIFIED 60FPS CLOCK: ECG + PCG + AUDIO + 4-VALVE SIM ==================== */
+const mCanvas = document.getElementById('monCanvas');
+const mCtx = mCanvas.getContext('2d');
+const hCanvas = document.getElementById('simCanvas');
+const hCtx = hCanvas.getContext('2d');
+
+function setupHiDPI(canvas, w, h) {
+  const dpr = Math.min(window.devicePixelRatio || 1, 2);
+  canvas.width = w * dpr; canvas.height = h * dpr;
+  canvas.getContext('2d').setTransform(dpr, 0, 0, dpr, 0, 0);
+}
+
+let lastTs = 0, cardiacPhase = 0, simPhase = 0, respPhase = 0;
+const ECG_BUF = new Array(220).fill(0);
+const PCG_BUF = new Array(220).fill(0);
+
+function evalCubic(p0, p1, p2, p3, t) {
+  const u = 1 - t;
+  return {
+    x: u*u*u*p0.x + 3*u*u*t*p1.x + 3*u*t*t*p2.x + t*t*t*p3.x,
+    y: u*u*u*p0.y + 3*u*u*t*p1.y + 3*u*t*t*p2.y + t*t*t*p3.y
+  };
+}
+function evalChain(segs, t) {
+  const sc = Math.min(0.9999, Math.max(0, t)) * segs.length;
+  const idx = Math.floor(sc), s = segs[idx];
+  return evalCubic(s[0], s[1], s[2], s[3], sc - idx);
+}
+
+const PATH_RIGHT = [
+  [{x:246,y:34},  {x:246,y:96},  {x:254,y:146}, {x:280,y:190}],
+  [{x:280,y:190}, {x:294,y:230}, {x:298,y:284}, {x:310,y:340}],
+  [{x:310,y:340}, {x:330,y:366}, {x:344,y:282}, {x:344,y:198}],
+  [{x:344,y:198}, {x:344,y:120}, {x:260,y:90},  {x:108,y:134}],
+  [{x:108,y:134}, {x:74,y:178},  {x:90,y:222},  {x:148,y:226}]
+];
+const PATH_LEFT = [
+  [{x:650,y:164}, {x:584,y:176}, {x:520,y:184}, {x:478,y:196}],
+  [{x:478,y:196}, {x:466,y:236}, {x:466,y:292}, {x:452,y:346}],
+  [{x:452,y:346}, {x:432,y:370}, {x:412,y:276}, {x:412,y:192}],
+  [{x:412,y:192}, {x:412,y:76},  {x:516,y:68},  {x:526,y:142}]
+];
+const PATH_SHUNT_ASD = [
+  [{x:474,y:192}, {x:428,y:192}, {x:380,y:192}, {x:308,y:196}],
+  [{x:308,y:196}, {x:298,y:252}, {x:304,y:314}, {x:322,y:334}],
+  [{x:322,y:334}, {x:344,y:284}, {x:344,y:198}, {x:344,y:120}],
+  [{x:344,y:120}, {x:304,y:88},  {x:210,y:92},  {x:108,y:134}]
+];
+const PATH_SHUNT_VSD = [
+  [{x:450,y:312}, {x:412,y:312}, {x:374,y:312}, {x:328,y:312}],
+  [{x:328,y:312}, {x:344,y:276}, {x:344,y:198}, {x:344,y:120}],
+  [{x:344,y:120}, {x:304,y:88},  {x:210,y:92},  {x:108,y:134}]
+];
+const PATH_SHUNT_EISEN = [
+  [{x:316,y:312}, {x:356,y:312}, {x:402,y:312}, {x:446,y:312}],
+  [{x:446,y:312}, {x:428,y:268}, {x:414,y:202}, {x:412,y:124}],
+  [{x:412,y:124}, {x:412,y:72},  {x:516,y:68},  {x:526,y:142}]
+];
+
+const CELLS = [];
+for (let i = 0; i < 66; i++) {
+  const lane = i < 24 ? 'right' : (i < 48 ? 'left' : 'shunt');
+  CELLS.push({ lane, t: (i % 24) / 24, speed: 0.0025 + (i % 4) * 0.0002, r: lane === 'shunt' ? 4.5 : 4.1 });
+}
+
+function drawMonitor(ph, eff) {
+  const w = 460, h = 124;
+  mCtx.clearRect(0, 0, w, h);
+
+  mCtx.strokeStyle = 'rgba(148, 180, 212, 0.08)'; mCtx.lineWidth = 1;
+  for (let x = 0; x < w; x += 26) { mCtx.beginPath(); mCtx.moveTo(x, 0); mCtx.lineTo(x, h); mCtx.stroke(); }
+  for (let y = 0; y < h; y += 26) { mCtx.beginPath(); mCtx.moveTo(0, y); mCtx.lineTo(w, y); mCtx.stroke(); }
+
+  const g = (x, mu, sig) => Math.exp(-0.5 * Math.pow((x - mu) / sig, 2));
+
+  let ecg = 0.16 * g(ph, 0.12, 0.025) - 0.15 * g(ph, 0.205, 0.007);
+  if (eff === 'normal') {
+    ecg += 1.02 * g(ph, 0.228, 0.009) - 0.26 * g(ph, 0.252, 0.008) + 0.26 * g(ph, 0.46, 0.044);
+  } else if (eff === 'asd') {
+    ecg += 0.78 * g(ph, 0.224, 0.008) - 0.22 * g(ph, 0.244, 0.007) + 0.56 * g(ph, 0.264, 0.009) + 0.24 * g(ph, 0.46, 0.044);
+  } else if (eff === 'vsd') {
+    ecg += 1.28 * g(ph, 0.228, 0.009) - 0.34 * g(ph, 0.252, 0.008) + 0.28 * g(ph, 0.45, 0.042);
+  } else {
+    ecg += 0.85 * g(ph, 0.224, 0.010) - 0.28 * g(ph, 0.248, 0.009) + 0.68 * g(ph, 0.274, 0.011) - 0.30 * g(ph, 0.46, 0.045);
+  }
+
+  let pcg = 0;
+  if (S.spot === 'lung') {
+    const rEnv = Math.sin(respPhase * Math.PI);
+    pcg = (Math.random() * 2 - 1) * 0.18 * Math.max(0, rEnv);
+    if ((eff === 'vsd' || eff === 'eisen') && respPhase > 0.2 && respPhase < 0.65 && Math.random() < 0.2) {
+      pcg += (Math.random() > 0.5 ? 1 : -1) * 0.56;
+    }
+  } else {
+    pcg += g(ph, 0.232, 0.015) * Math.sin(ph * 260) * 0.82;
+    if (eff === 'asd' && S.spot === 'ics2' && ph > 0.27 && ph < 0.48) {
+      pcg += (Math.random() * 2 - 1) * 0.36 * Math.sin(((ph - 0.27) / 0.21) * Math.PI);
+    } else if (eff === 'vsd' && (S.spot === 'ics4' || S.spot === 'apex') && ph > 0.25 && ph < 0.51) {
+      pcg += (Math.random() * 2 - 1) * 0.54;
+    }
+    pcg += g(ph, 0.522, 0.014) * Math.sin(ph * 310) * (eff === 'eisen' ? 1.05 : 0.72);
+    if (eff === 'asd') pcg += g(ph, 0.602, 0.014) * Math.sin(ph * 290) * 0.65;
+  }
+
+  ECG_BUF.push(ecg); if (ECG_BUF.length > 220) ECG_BUF.shift();
+  PCG_BUF.push(pcg); if (PCG_BUF.length > 220) PCG_BUF.shift();
+
+  mCtx.beginPath(); mCtx.strokeStyle = '#10B981'; mCtx.lineWidth = 2; mCtx.lineJoin = 'round';
+  for (let i = 0; i < ECG_BUF.length; i++) {
+    const x = (i / 219) * w, y = 42 - ECG_BUF[i] * 24;
+    if (i === 0) mCtx.moveTo(x, y); else mCtx.lineTo(x, y);
+  }
+  mCtx.stroke();
+
+  mCtx.beginPath(); mCtx.strokeStyle = '#FBBF24'; mCtx.lineWidth = 1.9; mCtx.lineJoin = 'round';
+  for (let i = 0; i < PCG_BUF.length; i++) {
+    const x = (i / 219) * w, y = 94 - PCG_BUF[i] * 23;
+    if (i === 0) mCtx.moveTo(x, y); else mCtx.lineTo(x, y);
+  }
+  mCtx.stroke();
+}
+
+function drawHeartSim(ph, eff, dtSec) {
+  const w = 760, h = 500;
+  hCtx.clearRect(0, 0, w, h);
+
+  const atrialKick = (ph >= 0.08 && ph < 0.20) ? Math.sin(((ph - 0.08) / 0.12) * Math.PI) : 0;
+  const ventSys = (ph >= 0.22 && ph < 0.52) ? Math.sin(((ph - 0.22) / 0.30) * Math.PI) : 0;
+  const avOpen = (ph < 0.20 || ph > 0.56) ? 1 : 0;
+  const aorOpen = (ph >= 0.24 && ph < 0.51) ? 1 : 0;
+  const pulOpen = (ph >= 0.24 && ph < (eff === 'asd' ? 0.58 : 0.52)) ? 1 : 0;
+
+  if (S.closed && S.occAnim < 1) S.occAnim = Math.min(1, S.occAnim + dtSec * 3.5);
+  if (!S.closed && S.occAnim > 0) S.occAnim = Math.max(0, S.occAnim - dtSec * 4.5);
+
+  const rightDil = (eff === 'asd' || eff === 'eisen') ? 12 : 0;
+  const leftDil = (eff === 'vsd') ? 10 : 0;
+
+  function drawLungBox(cx, cy, title, isRed) {
+    hCtx.save();
+    hCtx.fillStyle = (eff === 'vsd' || eff === 'eisen') ? '#FEE2E2' : (isRed ? '#FEF2F2' : '#E8F4FC');
+    hCtx.strokeStyle = S.anat === 'lung' ? '#F59E0B' : (isRed ? '#EF4444' : '#0284C7');
+    hCtx.lineWidth = S.anat === 'lung' ? 3.2 : 1.8;
+    hCtx.beginPath(); hCtx.ellipse(cx, cy, 46, 62, isRed ? 0.1 : -0.1, 0, Math.PI * 2); hCtx.fill(); hCtx.stroke();
+    hCtx.font = '800 11.5px -apple-system, sans-serif'; hCtx.fillStyle = isRed ? '#E11D48' : '#0369A1'; hCtx.textAlign = 'center';
+    hCtx.fillText(title, cx, cy - 2);
+    hCtx.font = '600 9.5px -apple-system, sans-serif'; hCtx.fillStyle = '#64748B';
+    hCtx.fillText(isRed ? 'Kaya O₂' : 'Ambil O₂', cx, cy + 14);
+    hCtx.restore();
+  }
+  drawLungBox(90, 168, 'Paru Kanan', false);
+  drawLungBox(670, 172, 'Paru Kiri', true);
+
+  hCtx.fillStyle = '#0284C7';
+  hCtx.beginPath(); hCtx.roundRect(232, 24, 28, 126, 10); hCtx.fill();
+  hCtx.beginPath(); hCtx.roundRect(232, 376, 28, 86, 10); hCtx.fill();
+
+  hCtx.strokeStyle = '#EF4444'; hCtx.lineWidth = 15; hCtx.lineCap = 'round';
+  hCtx.beginPath(); hCtx.moveTo(524, 174); hCtx.lineTo(628, 162); hCtx.stroke();
+  hCtx.beginPath(); hCtx.moveTo(524, 198); hCtx.lineTo(628, 200); hCtx.stroke();
+
+  const aGrad = hCtx.createLinearGradient(396, 42, 536, 200);
+  aGrad.addColorStop(0, '#F87171'); aGrad.addColorStop(1, '#E11D48');
+  hCtx.strokeStyle = aGrad; hCtx.lineWidth = 30;
+  hCtx.beginPath(); hCtx.moveTo(412, 206); hCtx.lineTo(412, 108); hCtx.bezierCurveTo(412, 48, 526, 48, 526, 122); hCtx.lineTo(526, 146); hCtx.stroke();
+  hCtx.lineWidth = 10;
+  hCtx.beginPath();
+  hCtx.moveTo(434, 62); hCtx.lineTo(430, 26); hCtx.moveTo(468, 54); hCtx.lineTo(468, 20); hCtx.moveTo(500, 62); hCtx.lineTo(506, 26);
+  hCtx.stroke();
+
+  const pGrad = hCtx.createLinearGradient(120, 82, 360, 210);
+  pGrad.addColorStop(0, eff === 'eisen' ? '#7C3AED' : '#38BDF8');
+  pGrad.addColorStop(1, eff === 'eisen' ? '#5B21B6' : '#0369A1');
+  hCtx.strokeStyle = pGrad;
+  hCtx.lineWidth = eff === 'eisen' ? 20 : ((eff === 'asd' || eff === 'vsd') ? 30 : 25);
+  hCtx.beginPath(); hCtx.moveTo(344, 214); hCtx.lineTo(344, 122); hCtx.bezierCurveTo(344, 82, 250, 80, 128, 128); hCtx.stroke();
+
+  hCtx.save();
+  hCtx.translate(380, 294); hCtx.scale(1 - ventSys * 0.024, 1 - ventSys * 0.016); hCtx.translate(-380, -294);
+
+  const mGrad = hCtx.createLinearGradient(220, 130, 540, 445);
+  mGrad.addColorStop(0, '#FFE4E6'); mGrad.addColorStop(0.5, '#FECDD3'); mGrad.addColorStop(1, '#FDA4AF');
+  hCtx.fillStyle = mGrad; hCtx.strokeStyle = '#E11D48'; hCtx.lineWidth = eff === 'eisen' ? 7 : 4.2;
+  hCtx.beginPath();
+  hCtx.moveTo(380, 126);
+  hCtx.bezierCurveTo(270 - rightDil, 122, 206 - rightDil, 200, 218 - rightDil, 292);
+  hCtx.bezierCurveTo(230 - rightDil, 376, 300, 434, 382, 456);
+  hCtx.bezierCurveTo(472 + leftDil, 434, 536 + leftDil, 366, 540 + leftDil, 276);
+  hCtx.bezierCurveTo(544 + leftDil, 192, 482 + leftDil, 122, 380, 126);
+  hCtx.closePath(); hCtx.fill(); hCtx.stroke();
+
+  const aSq = 1 - atrialKick * 0.036;
+  hCtx.save(); hCtx.translate(304, 192); hCtx.scale(aSq, aSq); hCtx.translate(-304, -192);
+  hCtx.fillStyle = '#E0F2FE'; hCtx.strokeStyle = '#0284C7'; hCtx.lineWidth = 2.2;
+  hCtx.beginPath(); hCtx.moveTo(238 - rightDil * 0.6, 190); hCtx.bezierCurveTo(240 - rightDil * 0.6, 148, 290, 140, 366, 154); hCtx.lineTo(366, 232); hCtx.lineTo(246 - rightDil * 0.5, 232); hCtx.closePath(); hCtx.fill(); hCtx.stroke(); hCtx.restore();
+
+  hCtx.save(); hCtx.translate(456, 192); hCtx.scale(aSq, aSq); hCtx.translate(-456, -192);
+  hCtx.fillStyle = '#FFE4E6'; hCtx.strokeStyle = '#EF4444'; hCtx.lineWidth = 2.2;
+  hCtx.beginPath(); hCtx.moveTo(520 + leftDil * 0.5, 190); hCtx.bezierCurveTo(518 + leftDil * 0.5, 148, 468, 140, 394, 154); hCtx.lineTo(394, 232); hCtx.lineTo(512 + leftDil * 0.5, 232); hCtx.closePath(); hCtx.fill(); hCtx.stroke(); hCtx.restore();
+
+  hCtx.fillStyle = '#BAE6FD'; hCtx.strokeStyle = eff === 'eisen' ? '#7C3AED' : '#0284C7'; hCtx.lineWidth = eff === 'eisen' ? 6 : 2.4;
+  hCtx.beginPath(); hCtx.moveTo(248 - rightDil * 0.5, 242); hCtx.lineTo(366, 242); hCtx.lineTo(366, 422); hCtx.bezierCurveTo(294 - rightDil * 0.4, 398, 252 - rightDil * 0.4, 338, 248 - rightDil * 0.5, 242); hCtx.closePath(); hCtx.fill(); hCtx.stroke();
+
+  hCtx.fillStyle = '#FECACA'; hCtx.strokeStyle = '#EF4444'; hCtx.lineWidth = 4.4;
+  hCtx.beginPath(); hCtx.moveTo(510 + leftDil * 0.5, 242); hCtx.lineTo(394, 242); hCtx.lineTo(394, 422); hCtx.bezierCurveTo(466 + leftDil * 0.4, 398, 506 + leftDil * 0.4, 338, 510 + leftDil * 0.5, 242); hCtx.closePath(); hCtx.fill(); hCtx.stroke();
+
+  const vDip = avOpen * 19; hCtx.lineCap = 'round';
+  hCtx.strokeStyle = 'rgba(255,255,255,0.88)'; hCtx.lineWidth = 1.4;
+  hCtx.beginPath(); hCtx.moveTo(302, 237 + vDip); hCtx.lineTo(286, 310); hCtx.moveTo(312, 237 + vDip); hCtx.lineTo(324, 316); hCtx.stroke();
+  hCtx.strokeStyle = S.anat === 'tri' ? '#F59E0B' : '#0369A1'; hCtx.lineWidth = S.anat === 'tri' ? 5.5 : 4.2;
+  hCtx.beginPath(); hCtx.moveTo(260, 237); hCtx.lineTo(302, 237 + vDip); hCtx.moveTo(354, 237); hCtx.lineTo(312, 237 + vDip); hCtx.stroke();
+
+  hCtx.strokeStyle = 'rgba(255,255,255,0.88)'; hCtx.lineWidth = 1.4;
+  hCtx.beginPath(); hCtx.moveTo(448, 237 + vDip); hCtx.lineTo(434, 316); hCtx.moveTo(458, 237 + vDip); hCtx.lineTo(474, 310); hCtx.stroke();
+  hCtx.strokeStyle = S.anat === 'mit' ? '#F59E0B' : '#E11D48'; hCtx.lineWidth = S.anat === 'mit' ? 5.5 : 4.2;
+  hCtx.beginPath(); hCtx.moveTo(406, 237); hCtx.lineTo(448, 237 + vDip); hCtx.moveTo(500, 237); hCtx.lineTo(458, 237 + vDip); hCtx.stroke();
+
+  const pLift = pulOpen * 9;
+  hCtx.strokeStyle = S.anat === 'pul' ? '#F59E0B' : '#0369A1'; hCtx.lineWidth = S.anat === 'pul' ? 4.8 : 3.4;
+  hCtx.beginPath(); hCtx.moveTo(332, 186); hCtx.lineTo(344, 186 - pLift); hCtx.moveTo(356, 186); hCtx.lineTo(344, 186 - pLift); hCtx.stroke();
+
+  const aLift = aorOpen * 9;
+  hCtx.strokeStyle = S.anat === 'aor' ? '#F59E0B' : '#E11D48'; hCtx.lineWidth = S.anat === 'aor' ? 4.8 : 3.4;
+  hCtx.beginPath(); hCtx.moveTo(400, 182); hCtx.lineTo(412, 182 - aLift); hCtx.moveTo(424, 182); hCtx.lineTo(412, 182 - aLift); hCtx.stroke();
+
+  hCtx.fillStyle = '#F43F5E'; hCtx.strokeStyle = '#BE123C'; hCtx.lineWidth = 1.8;
+  if (eff === 'asd') {
+    hCtx.beginPath(); hCtx.roundRect(373, 152, 14, 22, 4); hCtx.fill(); hCtx.stroke();
+    hCtx.beginPath(); hCtx.roundRect(373, 210, 14, 24, 4); hCtx.fill(); hCtx.stroke();
+    hCtx.save(); hCtx.strokeStyle = '#7C3AED'; hCtx.lineWidth = 2.6; hCtx.setLineDash([4, 3]);
+    hCtx.beginPath(); hCtx.arc(380, 192, 16 + Math.sin(ph * Math.PI * 2) * 2, 0, Math.PI * 2); hCtx.stroke(); hCtx.restore();
+  } else {
+    hCtx.beginPath(); hCtx.roundRect(373, 152, 14, 82, 5); hCtx.fill(); hCtx.stroke();
+  }
+
+  hCtx.fillStyle = '#F43F5E'; hCtx.strokeStyle = '#BE123C';
+  if (eff === 'vsd' || eff === 'eisen') {
+    hCtx.beginPath(); hCtx.roundRect(373, 240, 14, 48, 4); hCtx.fill(); hCtx.stroke();
+    hCtx.beginPath(); hCtx.roundRect(373, 334, 14, 90, 5); hCtx.fill(); hCtx.stroke();
+    hCtx.save(); hCtx.strokeStyle = '#7C3AED'; hCtx.lineWidth = 2.6; hCtx.setLineDash([4, 3]);
+    hCtx.beginPath(); hCtx.arc(380, 311, 18 + Math.sin(ph * Math.PI * 2) * 2, 0, Math.PI * 2); hCtx.stroke(); hCtx.restore();
+  } else {
+    hCtx.beginPath(); hCtx.roundRect(373, 240, 14, 184, 6); hCtx.fill(); hCtx.stroke();
+  }
+
+  if (S.occAnim > 0.01 && (S.cond === 'asd' || S.cond === 'vsd')) {
+    const oy = S.cond === 'asd' ? 192 : 311;
+    hCtx.save(); hCtx.translate(380, oy); hCtx.scale(S.occAnim, S.occAnim);
+    hCtx.fillStyle = '#10B981'; hCtx.strokeStyle = '#FFFFFF'; hCtx.lineWidth = 1.8;
+    hCtx.beginPath(); hCtx.roundRect(-18, -16, 7, 32, 3); hCtx.fill(); hCtx.stroke();
+    hCtx.beginPath(); hCtx.roundRect(11, -16, 7, 32, 3); hCtx.fill(); hCtx.stroke();
+    hCtx.fillStyle = '#34D399'; hCtx.beginPath(); hCtx.roundRect(-11, -7, 22, 14, 2); hCtx.fill(); hCtx.stroke();
+    hCtx.restore();
+  }
+
+  const spMul = (S.simPaused ? 0 : S.simSpeed) * (VITALS[eff].hr / 78) * (1 + ventSys * 0.42);
+  CELLS.forEach(p => {
+    p.t = (p.t + p.speed * spMul) % 1;
+    let chain = null, col = '#0284C7';
+    if (p.lane === 'right') { chain = PATH_RIGHT; col = p.t > 0.84 ? '#EF4444' : '#0284C7'; }
+    else if (p.lane === 'left') { chain = PATH_LEFT; col = (eff === 'eisen' && p.t > 0.56) ? '#7C3AED' : '#EF4444'; }
+    else {
+      if (eff === 'normal') return;
+      col = '#7C3AED';
+      chain = eff === 'asd' ? PATH_SHUNT_ASD : (eff === 'vsd' ? PATH_SHUNT_VSD : PATH_SHUNT_EISEN);
+    }
+    const ptPrev = evalChain(chain, (p.t - 0.015 + 1) % 1), pt = evalChain(chain, p.t);
+    hCtx.beginPath(); hCtx.moveTo(ptPrev.x, ptPrev.y); hCtx.lineTo(pt.x, pt.y);
+    hCtx.strokeStyle = col; hCtx.globalAlpha = 0.34; hCtx.lineWidth = p.r * 1.45; hCtx.lineCap = 'round'; hCtx.stroke();
+    hCtx.globalAlpha = 1;
+    hCtx.beginPath(); hCtx.arc(pt.x, pt.y, p.r, 0, Math.PI * 2); hCtx.fillStyle = col; hCtx.fill();
+    hCtx.strokeStyle = '#FFFFFF'; hCtx.lineWidth = 1.1; hCtx.stroke();
+  });
+
+  hCtx.restore();
+
+  function drawPill(x, y, txt, bg, fg) {
+    hCtx.font = '800 10.5px -apple-system, sans-serif';
+    const tw = hCtx.measureText(txt).width + 14;
+    hCtx.fillStyle = bg; hCtx.beginPath(); hCtx.roundRect(x - tw / 2, y - 10, tw, 20, 8); hCtx.fill();
+    hCtx.fillStyle = fg; hCtx.textAlign = 'center'; hCtx.fillText(txt, x, y + 4);
+  }
+  drawPill(274, 188, 'Serambi Kanan', 'rgba(255,255,255,0.92)', '#0369A1');
+  drawPill(486, 188, 'Serambi Kiri', 'rgba(255,255,255,0.92)', '#E11D48');
+  drawPill(298, 360, eff === 'eisen' ? 'Bilik Kanan Tebal' : 'Bilik Kanan', 'rgba(255,255,255,0.92)', '#0369A1');
+  drawPill(462, 360, 'Bilik Kiri', 'rgba(255,255,255,0.92)', '#E11D48');
+}
+
+function masterLoop(ts) {
+  if (!lastTs) lastTs = ts;
+  const dtSec = Math.min(0.05, (ts - lastTs) / 1000);
+  lastTs = ts;
+
+  const eff = S.closed ? 'normal' : S.cond;
+  const hr = VITALS[eff].hr, rr = VITALS[eff].rr;
+  const beatDur = 60 / hr;
+
+  const prevP = cardiacPhase;
+  cardiacPhase = (cardiacPhase + dtSec * (hr / 60)) % 1;
+
+  if (prevP < 0.23 && cardiacPhase >= 0.23) triggerS1(eff, S.spot);
+  if (prevP < 0.27 && cardiacPhase >= 0.27) triggerMurmur(eff, S.spot, beatDur);
+  if (prevP < 0.52 && cardiacPhase >= 0.52) triggerS2(eff, S.spot, false);
+  if (eff === 'asd' && prevP < 0.60 && cardiacPhase >= 0.60) triggerS2(eff, S.spot, true);
+
+  const prevR = respPhase;
+  respPhase = (respPhase + dtSec * (rr / 60)) % 1;
+  if (prevR > respPhase) triggerBreath(eff);
+
+  if (!S.simPaused) simPhase = (simPhase + dtSec * ((eff === 'normal' ? 78 : hr) / 60) * S.simSpeed) % 1;
+
+  const hb = (cardiacPhase >= 0.22 && cardiacPhase < 0.52) ? Math.sin(((cardiacPhase - 0.22) / 0.30) * Math.PI) : 0;
+  document.getElementById('torsoHeart').style.transform = `scale(${(1 + hb * 0.055).toFixed(3)})`;
+
+  const lw = Math.sin(respPhase * Math.PI * 2);
+  document.getElementById('torsoLungs').style.transform = `scale(${(1 + lw * (eff === 'vsd' ? 0.048 : 0.028)).toFixed(3)}, ${(1 + lw * (eff === 'vsd' ? 0.036 : 0.022)).toFixed(3)})`;
+  document.getElementById('torsoDiaphragm').setAttribute('transform', `translate(0, ${(lw * 3.2).toFixed(1)})`);
+  document.getElementById('torsoRibs').setAttribute('opacity', (eff === 'vsd' || eff === 'eisen') ? (0.48 + Math.max(0, lw) * 0.38).toFixed(2) : '0.65');
+
+  drawMonitor(cardiacPhase, eff);
+  drawHeartSim(simPhase, eff, dtSec);
+  requestAnimationFrame(masterLoop);
+}
+
+function renderAll() {
+  renderT1(); renderT2(); renderT3(); renderT4(); renderT5();
+}
+
+window.onload = function () {
+  setupHiDPI(mCanvas, 460, 124);
+  setupHiDPI(hCanvas, 760, 500);
+  syncTorso();
+  renderAll();
+  requestAnimationFrame(masterLoop);
+};
+</script>
+</body>
+</html>
